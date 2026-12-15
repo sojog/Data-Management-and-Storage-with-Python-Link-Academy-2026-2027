@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 {
+            color:red;
+        }
+        h2 {
+            background-color:azure;
+        }
+    </style>
+</head>
+<body>
+    <h1> Pe langa HTML, exista CSS si JavaScript</h1>
+    <h1> Pe langa HTML, exista CSS si JavaScript</h1>
+    <h1> Pe langa HTML, exista CSS si JavaScript</h1>
+    <h2> CSS inseamna Cascading Style Sheet</h2>
+
+    <script>
+        console.log("Mesaj din Javascript ...")
+        document.querySelector("h1").innerHTML = "Mesaj schimbat dinamic.....dintr-un tag script"
+
+        element_h4 = document.createElement("h4")
+        element_h4.innerHTML = "Element creat dinamic"
+
+        document.body.appendChild(element_h4)
+
+    </script>
+
+</body>
+</html>
