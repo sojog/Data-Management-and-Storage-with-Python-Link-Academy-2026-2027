@@ -1,0 +1,16 @@
+{
+    "IPP": "Introduction to Python Programming",
+    "OOP": "Object-Oriented Python and Core Data Structures",
+    "IGG": "Introduction to Git and GitHub",
+    "DMS": "Data Management and Storage with Python",
+    "DSDS": "Databases and SQL for Data Science with Python",
+    "EL1": "English Language 1 / German Language 1*",
+    "DAP": "Data Analysis and Processing using Python",
+    "PDV": "Python Data Visualization",
+    "RDS": "R for Data Science and Data Analytics",
+    "DET": "Cloud Data Engineering Tools",
+    "MLP": "Introduction to Machine Learning using Python",
+    "BT": "Blockchain Technologies",
+    "CCS": "Cambridge Computer Science**",
+    "EL2": "English Language 2 / German Language 2*"
+}
