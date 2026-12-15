@@ -1,0 +1,2100 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="sr"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang="sr"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang="sr"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="ro"> <!--<![endif]-->
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta name="description" content="AI & Python - Cursul explică conceptele de bază ale programării, modalitățile în care sunt create și utilizate programele, precum și conceptele de scriere." />
+        <meta name="google-site-verification" content="dd9gcVoJ98dGSXbGO2mTs4BDRLugnVcW04FhZZbq9WE" />
+               <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+        <meta name="theme-color" content="#e31b23">
+        <link rel="icon" sizes="192x192" href="unnamed.png">
+        <link rel="stylesheet" href="https://www.link-academy.com/css/style.css?v=3.43" type="text/css" media="screen" />
+        <link rel="stylesheet" href="https://www.link-academy.com/css/style_kursevi.css" type="text/css" media="screen" />
+        <link rel="stylesheet" href="https://www.link-academy.com/css/style2.css" type="text/css" media="screen" />
+
+        <script id="facebook-jssdk" src="//connect.facebook.net/en_US/sdk.js#xfbml=1&amp;version=v2.6&amp;appId=212916545439194"></script>
+		<!-- <script src="https://www.google.com/recaptcha/api.js?render=6LcsofkUAAAAAFSvuTD5MgIJvGLsCKzGIDmBh2Om"></script> -->
+	<!-- <a  id="custoBox2" href="gdpr.php"></a> -->
+    <script src="https://www.google.com/recaptcha/enterprise.js?render=6Le0U_MqAAAAAAsT8MFDS-ZVxE88oorDvN1a2VOS"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){
+            dataLayer.push(arguments);
+        }
+        gtag('consent', 'default', {
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'analytics_storage': 'denied',
+            'wait_for_update': 2000
+        });
+    </script>
+    <!-- Google Tag Manager -->
+                     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+                     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+                     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+                     })(window,document,'script','dataLayer','GTM-W8HZD8');</script>
+                     <!-- End Google Tag Manager -->			<style>
+				.mobile-dugme {
+					display: none
+				}
+
+				.kolacici {
+					margin: 0 auto;
+					width: 961px;
+					background: transparent;
+				}
+
+				.kolacici p span a {
+					background: #e31b23;
+					padding: 8px 22px;
+					border-radius: 3px;
+					color: #fff;
+					text-decoration: none;
+				}
+
+				.kolacici p span {
+					text-decoration: none;
+					margin: 0 0 0 10px;
+					margin-top: 0px;
+					margin-top: 4px;
+				}
+
+				.kolacici-wrap {
+					background: #e1e1e1;
+					position: fixed;
+					bottom: 0;
+					left: 0;
+					right: 0;
+					margin: 0 auto;
+					-webkit-box-shadow: -1px 0px 5px 0px #ccc;
+					-moz-box-shadow: -1px 0px 5px 0px #ccc;
+					box-shadow: -1px 0px 5px 0px #ccc;
+					z-index: 9999;
+					max-width: 1000px;
+				}
+
+				.collapsible {
+					display: none;
+				}
+
+				.large-6.columns h5 {
+					font-weight: bold;
+					font-size: 1.1em;
+				}
+
+				#wrap-kolacic-wrap .kolacici .large-6 p {
+					font-size: 14px !important;
+					line-height: 18px;
+					font-weight: 300;
+				}
+
+				#wrap-kolacic-wrap .large-6.columns h5 {
+					font-size: 16px;
+					margin: 20px 0 30px;
+					line-height: 20px;
+				}
+
+				@media only screen and (min-width:996px) {
+					.kolacici p span {
+						float: right;
+					}
+
+					#wrap-kolacic-wrap .kolacici .content {
+						display: block;
+					}
+				}
+
+				@media only screen and (max-width:996px) {
+					.collapsible:hover {
+						border: 0;
+					}
+
+					.collapsible {
+						display: inline-block;
+						cursor: pointer;
+						border: none;
+						outline: none;
+						text-decoration: underline;
+						background: #e1e1e1;
+						font-size: 14px;
+						padding: 0;
+						color: #4e4e4e !important;
+						text-align: left;
+						line-height: 18px;
+					}
+
+					.collapsible.active:hover {
+						background: #e1e1e1;
+					}
+
+					.collapsible {
+						visibility: hidden;
+					}
+
+					.collapsible.active {
+						visibility: visible;
+					}
+
+					.collapsible::after {
+						content: "»";
+						display: inline-block;
+						margin-left: 5px;
+					}
+
+					#mobile-more {
+						display: block;
+						margin-bottom: 10px;
+						font-weight: 700;
+						text-decoration: none;
+						color: #383838;
+						margin-top: 15px;
+					}
+
+					#mobile-more::before {
+						content: "\203A";
+						margin-right: 3px;
+						font-size: 20px;
+					}
+
+					#mobile-more::before:hover {
+						transform: translateX(3px);
+						transition: 300ms all;
+					}
+
+					#mobile-more:hover {
+						color: #e31b23;
+					}
+
+					#politikaLink {
+						display: none;
+					}
+
+					#wrap-kolacic-wrap .kolacici .content {
+						display: none;
+						overflow: hidden;
+						margin: 0 0 10px;
+					}
+
+					.content {
+						display: none;
+						overflow: hidden;
+						margin: 0 0 10px;
+					}
+
+					.desktop-dugme {
+						display: none !important;
+					}
+
+					.kolacici {
+						width: 100%;
+					}
+
+					.kolacici p {
+						display: inline;
+					}
+
+					.kolacici p span {
+						display: block;
+						vertical-align: middle;
+						width: 100%;
+						margin-top: 0px;
+						margin-left: 0px;
+					}
+
+					.kolacici p span a {
+						background: #e31b23;
+						padding: 8px 0px;
+						border-radius: 3px;
+						color: #fff;
+						text-decoration: none;
+						display: block;
+						width: 100%;
+						text-align: center;
+						margin-right: 18px;
+						margin-bottom: 20px;
+					}
+
+					.kolacici-wrap {
+						width: 100%;
+						z-index: 999;
+					}
+
+					.large-6.columns {
+						margin: 0 20px;
+					}
+				}
+
+				@media only screen and (max-width: 1600px) {
+					.kolacici-wrap {
+						width: 90%;
+					}
+				}
+
+				@media only screen and (max-width: 1400px) and (min-width: 996px) {
+					.kolacici-wrap {
+						width: 100%;
+					}
+				}
+
+				@media only screen and (max-width: 767px) {
+					.kolacici-wrap {
+						width: 100%;
+					}
+				}
+
+				#wrap-kolacic-wrap .kolacici .content a {
+					color: #e31b23;
+				}
+			</style>
+		            <link rel="canonical" href="https://www.link-academy.com/python-development-program" />        
+        <title>
+            AI & Python | LINK Academy        </title>
+
+                <!--[if gte IE 5.5]>
+        <![if lt IE 7]>
+        <style type="text/css">
+        div#newsBaner {
+          /* IE5.5+/Win - this is more specific than the IE 5.0 version */
+          right: auto; bottom: auto;
+          left: expression( ( -0 - newsBaner.offsetWidth + ( document.documentElement.clientWidth ? document.documentElement.clientWidth : document.body.clientWidth ) + ( ignoreMe2 = document.documentElement.scrollLeft ? document.documentElement.scrollLeft : document.body.scrollLeft ) ) + 'px' );
+          top: expression( ( -0 - newsBaner.offsetHeight + ( document.documentElement.clientHeight ? document.documentElement.clientHeight : document.body.clientHeight ) + ( ignoreMe = document.documentElement.scrollTop ? document.documentElement.scrollTop : document.body.scrollTop ) ) + 'px' );
+        }
+        </style>
+        <![endif]>
+        <![endif]-->
+
+                
+        <script type="text/javascript">
+            document.addEventListener("DOMContentLoaded", function(event) {
+                $('.galerija a').lightBox();
+                $('.flexslider').flexslider();
+            });
+        </script>
+        <!-- !light box -->
+
+        <script>
+function recapcthaClient(action,forma)
+{
+	sendLeadForm(forma, undefined, undefined, function(){
+  
+        grecaptcha.enterprise.ready(async () => {
+            const token = await grecaptcha.enterprise.execute('6Le0U_MqAAAAAAsT8MFDS-ZVxE88oorDvN1a2VOS', {action:action});
+            var recaptchaResponse = forma.querySelector(".recaptchaResponse");
+            recaptchaResponse.value = token;
+            forma.submit();
+        });
+	})
+}
+</script>
+</head>
+
+<body>
+
+
+ <!--<div class="kolacici-wrap">
+    <div class="kolacici">
+      <p><img style="vertical-align: text-top;" alt="Semnul exclamarii" src="/cms/mestoZaUploadFajlove/uzvicnik_.png"> &nbsp;Acest site folosește cookie-uri pentru analiză, conținut personalizat și publicitate. Folosind acest site, confirmați că sunteți de acord. <a href="/politica-de-confidentialitate-a-utilizatorului?utm_source=&utm_medium=&utm_campaign=" id="politikaLink">Vezi detalii</a>.<span><a href="#" id="politikaOK">OK</a></span></p>
+    </div>
+  </div>-->
+  <!--kolacici-wrap-->
+	<header id="header">
+		
+			<div id="topRight">
+			
+				<ul>
+				   					<li><a href="/">LINK Academy</a></li>
+					<li><a rel="nofollow" href="/dls/">Platforma DL</a></li>
+					<li><a href="/adresa-si-numerele-de-telefon">Contact</a></li>
+                                        <li>
+                                            
+                                            <form role="search" method="get" class="search-form" action="https://www.link-academy.com/search">
+                                                <label>
+                                                    <input type="text" class="search-field" placeholder="Căutare…" name="q" maxlength="65" title="Căutare:" required="">
+                                                </label>
+                                                <input type="submit" class="search-submit" value="Căutare">
+                                            </form>
+                                      </li>
+				</ul>
+			</div>
+			
+			<div id="logo">
+			
+                            <a href="https://www.link-academy.com/"><img src="images/logo.png" alt="Pregătirea IT prin şcolarizare online şi tradiţional | LINK Academy"/></a>
+				
+			</div><!--end logo -->
+			
+			<div id="slogan">
+			
+				<p>Conform autorizării Departamentului de Examinări Internaționale Cambridge și a programelor de certificare IT de top la nivel global</p>
+				
+			</div><!--end slogan -->
+
+			
+		</header>
+		
+		<div id="links" class="cf animate">
+
+				<nav id="mainNav" class="cf">
+					<div id="imageTop">
+</div>
+                    <div id="imageTopSticky">
+                        <a href="https://www.link-academy.com/"><img src="images/logo-sticky.png" alt="Programi i kursevi - online ili tradicionalno. Stručnost je zagarantovana. | ITAcademy"></a>
+                    </div>
+					
+					<div id="navLeft" class="cf">
+														<script>
+								setTimeout(function(){document.getElementById('telefon-hide').remove();}, 15000);
+								</script>
+														<a href="tel:+40314326162" id="telefon-hide" class="nav-toggle-phone">0314 326 162</a>
+                                            						<a href="https://www.link-academy.com/" class="nav-toggle-logo"><img src="images/logo-sticky.png" alt="Pregătirea IT prin şcolarizare online şi tradiţional | LINK Academy"></a>
+						<div class="navCrte"></div>
+						<ul class="nav-collapse">
+						 
+                                    			<input type="checkbox" id="sm_1_4">
+                                                                <li>
+						<a  class="" href="/inscrieri-la-cursurile-de-it-numar-limitat-de-locuri">
+						ÎNSCRIERE													<label title="Toggle Drop-down" class="drop-icon" for="sm_1_4"><img src="images/iks.svg" alt="pictogramă x"></label>
+												</a>
+                                            
+						<ul class="sub-menu">                                                                        										<input type="checkbox" id="sm_2_40">
+									                                                                            <li>
+									
+										<a  href="/de-ce-sa-alegeti-link-academy" >
+										De ce să alegeţi LINK Academy?!																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_40"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/scolarizarea-de-la-incepatori-la-profesionisti"  >
+													De la începători la profesionişti                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/deficit-de-experti-it-in-romania"  >
+													În conformitate cu cerinţele pieţiei                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/link-academy-drumul-spre-o-cariera-de-succes"  >
+													Un drum sigur spre o carieră de succes                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cum-sa-iti-asiguri-un-loc-de-munca-bine-platit"  >
+													Un loc de muncă interesant şi bine plătit                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/practica-inainte-de-teorie"  >
+													Practica înainte de teorie                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/pareri-ale-studentilor-link-academy"  >
+													Succesele studenţilor noştri                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/de-ce-sa-pui-bani-deoparte-pentru-o-educatie-it-de-calitate"  >
+													De ce să pui bani deoparte pentru o educație IT de calitate?                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							 </ul>                        </li>
+                                        			<input type="checkbox" id="sm_1_2">
+                                                                <li>
+						<a  class="currentp" href="/cursuri-de-specializare-in-domeniul-it-6-departamante">
+						PROGRAME													<label title="Toggle Drop-down" class="drop-icon" for="sm_1_2"><img src="images/iks.svg" alt="pictogramă x"></label>
+												</a>
+                                            
+						<ul class="sub-menu">                                                                        										<input type="checkbox" id="sm_2_77">
+									                                                                            <li>
+									
+										<a  href="/programming-department" class="">
+										Programming Department																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_77"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/devops-cloud-program"  >
+													DevOps & Cloud                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/ai-machine-learning-program"  >
+													AI & Machine Learning                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/python-development-program"  class="">
+													<b>&#9679;&nbsp;&nbsp;</b>AI & Python Program                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/software-testing-and-qa-program-educational"  >
+													Software Testing and QA Program                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/frontend-javascript-development"  >
+													Frontend JavaScript with AI                                                                                 </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/microsoft-development-program"  >
+													Microsoft Development Program                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/java-development"  >
+													Java Development                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/programare-php"  >
+													Programare PHP                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                         										<input type="checkbox" id="sm_2_78">
+									                                                                            <li>
+									
+										<a  href="/design-and-multimedia-department" >
+										Design & Multimedia Department																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_78"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/ux-ui-pentru-program-intensiv"  >
+													UX/UI Design                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/print-and-graphic-design"  >
+													Print & Graphic Design with AI                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/web-design-2"  >
+													Web Design with AI                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/video-and-sound-production"  >
+													Motion Design                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                         										<input type="checkbox" id="sm_2_76">
+									                                                                            <li>
+									
+										<a  href="/administration-department" >
+										Administration Department																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_76"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/cybersecurity-program"  >
+													Cybersecurity                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/network-administration"  >
+													Network Administration                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                         										<input type="checkbox" id="sm_2_87">
+									                                                                            <li>
+									
+										<a  href="/it-business-department" >
+										IT Business Department																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_87"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/it-management"  >
+													IT Management                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/content-seo-manager"  >
+													Content & SEO Manager                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/social-media-manager-digital-marketing-planer-program"  >
+													Social Media Manager                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/ppc-digital-channels-manager"  >
+													Digital Marketing                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/web-project-manager-data-analyst"  >
+													Web Project Manager & Data Analyst                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                         										<input type="checkbox" id="sm_2_103">
+									                                                                            <li>
+									
+										<a  href="/3d-design-cad-department" >
+										3D Design & CAD																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_103"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/computer-aided-design"  >
+													Computer Aided Design                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/curs-de-design-interior"  >
+													Interior Design                                                                                 </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/architectural-design"  >
+													Architectural Design                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/product-design"  >
+													Product Design                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                         										<input type="checkbox" id="sm_2_110">
+									                                                                            <li>
+									
+										<a  href="/mobile-department" >
+										Mobile Department																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_110"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/microsoft-mobile-apps-development-program"  >
+													Microsoft Development (pentru Android și iOS)                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							 </ul>                        </li>
+                                        			<input type="checkbox" id="sm_1_5">
+                                                                <li>
+						<a  class="" href="/ce-obtineti-prin-scolarizarea-la-link-academy">
+						CE OBŢINEŢI													<label title="Toggle Drop-down" class="drop-icon" for="sm_1_5"><img src="images/iks.svg" alt="pictogramă x"></label>
+												</a>
+                                            
+						<ul class="sub-menu">                                                                                                                                                    <li>
+									
+										<a  href="/combinatia-de-cursuri-it-pentru-o-cariera-de-succes" >
+										Cursuri IT pentru o carieră de succes																				</a>
+                                                                            
+																		</li>
+							                                                                         										<input type="checkbox" id="sm_2_25">
+									                                                                            <li>
+									
+										<a  href="/ce-obtineti-prin-scolarizarea-la-link-academy" >
+										Şcolarizare perfectă																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_25"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/peste-500-de-titluri-noi-in-biblioteca-bogata"  >
+													Bibliotecă bogată                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                         										<input type="checkbox" id="sm_2_31">
+									                                                                            <li>
+									
+										<a  href="/4-secrete-care-te-vor-ajuta-sa-inveti-online" >
+										Învăţare susţinută de software																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_31"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/cum-inveti-cu-ajutorul-unui-software"  >
+													Testing and Learning Software                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cum-sa-integram-toate-functiile-educationale-la-un-loc"  >
+													Sistemul informatic LINK Academy                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cum-sa-gestionam-eficient-activitatea-bibliotecii"  >
+													Biblioteca Link                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/peste-7000-dintre-cele-mai-bune-titluri-la-un-click-distanta"  >
+													Biblioteca online Ebook Central                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/sistemele-informatice-link"  >
+													Sistemele Informatice Link                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/cursuri-optionale-de-limba-engleza-si-germana" >
+										Cursuri de limbă engleză și germană																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a rel="nofollow" href="http://designstudio.link-academy.com/" >
+										LINK Academy DesignStudio																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a rel="nofollow" href="http://www.link-group.eu/consilier-pentru-ajutor-in-studiu/" >
+										Consilier pentru ajutor în studiu																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/indrumare-online-unu-la-unu" >
+										Îndrumare online „unu la unu”																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="http://www.link-academy.com/LApp/" >
+										Aplicaţie LINK Academy Android																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="http://www.link-academy.com/IOSapp/" >
+										Aplicaţie LINK Academy iOS																				</a>
+                                                                            
+																		</li>
+							 </ul>                        </li>
+                                        			<input type="checkbox" id="sm_1_3">
+                                                                <li>
+						<a  class="" href="/cum-sa-inveti-de-acasa-obtine-diploma-internationala">
+						E-LEARNING													<label title="Toggle Drop-down" class="drop-icon" for="sm_1_3"><img src="images/iks.svg" alt="pictogramă x"></label>
+												</a>
+                                            
+						<ul class="sub-menu">                                                                                                                                                    <li>
+									
+										<a  href="/link-academy-distance-learning-system-demo" >
+										Încercaţi e-learning demo																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/avantajele-invatamantului-la-distanta" >
+										Avantajele învăţământului la distanţă																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/zece-motive-de-ce-cursurile-link-sunt-mai-bune-decat-altele" >
+										'10 motive' de ce suntem mai buni decât alţii																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/e-learning-sau-modul-traditional-de-invatare" >
+										E-learning vs. tradiţional																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/testele-selectate" >
+										Încercaţi e-teste																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/cum-se-utilizeaza-sistemul-dl" >
+										Utilizarea sistemului DL																				</a>
+                                                                            
+																		</li>
+							                                                                         										<input type="checkbox" id="sm_2_17">
+									                                                                            <li>
+									
+										<a  href="/descrierea-sistemului-de-invatare" >
+										Descrierea sistemului de învăţare																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_17"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/17-avantaje-ale-utilizarii-sistemului-dl"  >
+													Avantajele utilizării sistemului                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/schema-de-functionare-a-sistemului"  >
+													Schema de funcţionare a sistemului                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/platforma-dl"  >
+													Platforma DL                                                                                 </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cum-se-structureaza-sistemul-dl"  >
+													Elementele sistemului DL                                                                                 </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                         										<input type="checkbox" id="sm_2_15">
+									                                                                            <li>
+									
+										<a  href="/modelul-invatamantului-la-distanta" >
+										Modelul învăţământului la distanţă																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_15"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/cronologia-educatiei"  >
+													Cronologia educaţiei                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/ce-inseamna-invatamantul-de-la-distanta"  >
+													Noţiunea învăţământului la distanţă                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/afla-mai-multe-despre-invatamantul-la-distanta"  >
+													Definiţia învăţământului la distanţă                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/invatarea-prin-internet"  >
+													Învăţare prin Internet                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/justificarea-sociala"  >
+													Nevoi sociale                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/tendintele"  >
+													Tendinţe                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/trei-modele-prototip-de-educatie-si-cms"  >
+													Trei modele prototip de educaţie şi CMS                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="http://www.link-academy.com/LApp/" >
+										Aplicaţie LINK Academy Android																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="http://www.link-academy.com/IOSapp/" >
+										Aplicaţie LINK Academy iOS																				</a>
+                                                                            
+																		</li>
+							 </ul>                        </li>
+                                        			<input type="checkbox" id="sm_1_6">
+                                                                <li>
+						<a  class="" href="/obtineti-diploma-internationala-pentru-job-mai-bun">
+						DIPLOME ŞI CERTIFICATE													<label title="Toggle Drop-down" class="drop-icon" for="sm_1_6"><img src="images/iks.svg" alt="pictogramă x"></label>
+												</a>
+                                            
+						<ul class="sub-menu">                                                                        										<input type="checkbox" id="sm_2_73">
+									                                                                            <li>
+									
+										<a  href="/obtineti-diploma-internationala-pentru-job-mai-bun" >
+										Importanţa certificării IT																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_73"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/certificarile-obtinute-la-link-academy-in-domeniul-it"  >
+													Certificarea profesioniştilor IT                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cautati-specialisti-it-competenti-capabili-si-verificati"  >
+													Căutaţi specialişti IT competenţi?                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cat-pot-castiga-daca-am-o-certificat-it"  >
+													Câţi bani aduc certificatele IT                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/avantajele-la-angajare-pentru-specialistii-it-cu-certificat"  >
+													De ce angajează companiile specialişti IT                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/certificatul-link-academy" >
+										Certificat LINK Academy 																				</a>
+                                                                            
+																		</li>
+							                                                                         										<input type="checkbox" id="sm_2_70">
+									                                                                            <li>
+									
+										<a  href="/certificarile-internationale-cambridge-obtinute-la-link-academy" >
+										Cambridge International Certificate																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_70"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/link-group-centru-acreditat-cambridge"  >
+													Cambridge International Centre                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/de-ce-cambridge-international-certificates"  >
+													De ce Cambridge International Certificate                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/certificarile-internationale-cambridge-obtinute-la-link-academy"  >
+													Recunoaşterea Cambridge-ului                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/recunoasterea-cambridge-invatamantul-superior"  >
+													Recunoaşterea Cambridge-ului - învăţământ superior                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/recunoasterea-cambridge-organizatii-si-asociatii"  >
+													Recunoaşterea Cambridge-ului- organizaţii                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cambridge-international-asa-level-business"  >
+													Cambridge International AS&A Level Business                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cambridge-international-asa-level-computer-science"  >
+													Cambridge International AS&A Level Computer Science                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cui-sunt-destinate-certificatele-cambridge"  >
+													Cui sunt destinate certificatele Cambridge?                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/certificate-microsoft-obtinute-la-link-academy" >
+										Certificate Microsoft																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/obtine-certificate-adobe" >
+										Certificate Adobe 																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/certificarea-cisco-certified-network-associate-ccna" >
+										Certificarea Cisco																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/certificarea-comptia-a" >
+										Certificarea CompTIA  																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/obtine-certificarea-oracle-java" >
+										Certificarea Oracle Java																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/istqb-certificare-recunocuta-pentru-testeri-software" >
+										Certificarea ISTQB®																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/certificarea-autodesk-necesara-oricarui-arhitect-sau-proiectant" >
+										Certificarea Autodesk																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/certificatul-unity" >
+										Certificarea Unity																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/certificarea-python-institute" >
+										Certificarea Python Institute																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/certificarea-information-technology-specialist" >
+										Certificarea IT Specialist																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/certificarea-w3schools" >
+										Certificarea W3Schools																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/certificarea-ciw-javascript-specialist" >
+										Certificarea CIW																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/obtine-certificarea-lpic" >
+										Certificarea LPIC																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/the-institute-of-commercial-management-certificate-icm" >
+										Certificarea ICM																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/certificarea-android-atc" >
+										Certificarea Android ATC																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/ce-trebuie-sa-faceti-dupa-ce-obtineti-certificatul" >
+										Ce să faceți după obținerea certificatului?																				</a>
+                                                                            
+																		</li>
+							 </ul>                        </li>
+                                        			<input type="checkbox" id="sm_1_1">
+                                                                <li>
+						<a  class="" href="/aflati-mai-multe-despre-link-academy">
+						DESPRE LINK ACADEMY													<label title="Toggle Drop-down" class="drop-icon" for="sm_1_1"><img src="images/iks.svg" alt="pictogramă x"></label>
+												</a>
+                                            
+						<ul class="sub-menu">                                                                                                                                                    <li>
+									
+										<a  href="/echipa-de-profesori-indrumatorii-tai-spre-o-cariera-de-succes" >
+										LINK Academy team																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/misiunea-si-sarcinile" >
+										Misiunea şi sarcina noastră																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/afilierea-la-diverse-organizatii" >
+										Memberships şi Parteneriate																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/pareri-ale-studentilor-link-academy" >
+										Succesele studenţilor noştri																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/galeria-imaginilor" >
+										Galeria imaginilor																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/adresa-si-numerele-de-telefon" >
+										Adresa şi telefoane																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/intrebari-frecvente-link-academy" >
+										Întrebări frecvente																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/pagina-de-contact-link-academy" >
+										Adresaţi-ne întrebări																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/cum-arata-7-zile-din-viata-unui-cursant-link-academy" >
+										Cum arată 7 zile din viața unui cursant LINK Academy?																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="/din-ce-cauza-europa-insista-asupra-invatamantului-nonformal" >
+										Model european de învăţământ																				</a>
+                                                                            
+																		</li>
+							                                                                         										<input type="checkbox" id="sm_2_120">
+									                                                                            <li>
+									
+										<a  href="/cum-va-ajutam-in-orientarea-profesionala" >
+										ORIENTAREA PROFESIONALĂ																					<label title="Toggle Drop-down" class="drop-icon" for="sm_2_120"><img src="images/iks.svg" alt="pictogramă x"></label>
+																				</a>
+                                                                            
+																		<ul class="sub-menu">
+									                                                                                <li>
+                                                                                <a  href="/cu-ce-se-ocupa-un-administrator-de-infrastructura-it"  >
+													Cu ce se ocupă un administrator de infrastructură IT?                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cu-ce-se-ocupa-programatorul-web"  >
+													Cu ce se ocupă un programator web?                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cu-ce-se-ocupa-un-manager-it"  >
+													Programatorul programează, dar cu ce se ocupă un IT manager?                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cu-ce-se-ocupa-un-designer"  >
+													Cu ce se ocupă un designer?                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/ce-face-un-expert-cad"  >
+													Ce face un expert CAD?                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/ce-face-un-programator-de-aplicatii-mobile"  >
+													Ce face un programator de aplicații mobile?                                                                                </a>
+                                                                                </li>
+										                                                                                <li>
+                                                                                <a  href="/cum-obtii-un-job-de-programator-junior"  >
+													Cum obții un job de programator junior?                                                                                </a>
+                                                                                </li>
+										 
+									</ul>
+                                                                         
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="http://www.link-academy.com/cms/mestoZaUploadFajlove/Regulament_de_scolarizare_(2010-2024).pdf" >
+										Regulamentul de școlarizare (2010-2024)																				</a>
+                                                                            
+																		</li>
+							                                                                                                                                                     <li>
+									
+										<a  href="http://www.link-academy.com/cms/mestoZaUploadFajlove/Regulament_de_scolarizare.pdf" >
+										Regulamentul de școlarizare (2025)																				</a>
+                                                                            
+																		</li>
+							 </ul>                        </li>
+                    				
+				
+
+                         <li class="searchMenu">
+                    
+                    <form role="search" method="get" class="search-form" action="https://www.link-academy.com/search" style="padding: 11px 8px 9px">
+                        <label>
+                            <input type="text" class="search-field-white" placeholder="Căutare..." name="q" maxlength="65" title="Căutare:" required="">
+                        </label>
+                        <input type="submit" class="search-submit" value="Pretraži" style="">
+                    </form>
+                    </li>
+
+						</ul>
+					</div> <!--end navLeft -->
+					
+				
+				</nav>
+				
+			</div> <!--end links-->
+<div id="wrapper" class="cf">
+	
+<nav id="wrapperNav">
+	<p class="paragrafTop">Educație profesională:</p>
+	<img class="paragrafTopStrl" src="/images/strelica.png"  alt="săgeată"/>
+	<ul>	
+		<li><a href="/programming-department"class="current">Programming</a></li><li><a href="/design-and-multimedia-department">Design & Multimedia</a></li><li><a href="/administration-department">Administration</a></li><li><a href="/it-business-department">IT Business</a></li><li><a href="/3d-design-cad-department">Design 3D şi CAD</a></li><li><a href="/mobile-department">Mobile Development</a></li>	</ul>
+</nav>			
+		<div id="mainContent" role="main" class="cf">
+                    			<div class="topNews"><a id="ProgrammingDepartment" href="https://www.link-academy.com/inscrieri-la-cursurile-de-it-numar-limitat-de-locuri"> <img src="https://www.link-academy.com/cms/mestoZaUploadFajlove/programming-baner.png" width="740" border="0" alt="Inscrie-te" /></a></div>                    			<div id="content">
+                            			<div id="breadcrumb">
+			<div class="left-bread">
+				Aici sunteţi: <a href="https://www.link-academy.com/" >
+Pagina principală</a> 
+ &raquo; <a href="/cursuri-de-specializare-in-domeniul-it-6-departamante">Programe</a> &raquo; <a href="/programming-department">Programming department</a> &raquo; Ai & python program    </div>
+  <div class="social-bread" style='display:block'> 
+
+					<!-- Sharingbutton Facebook -->
+					<a class="resp-sharing-button__link social-bread-btn" href="https://facebook.com/sharer/sharer.php?u=http://www.link-academy.com/python-development-program" target="_blank" aria-label="Share on Facebook">
+					  <div style="padding: 0.6em;" class="resp-sharing-button resp-sharing-button--facebook resp-sharing-button--large"><div aria-hidden="true" class="resp-sharing-button__icon resp-sharing-button__icon--solid">
+						<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.77 7.46H14.5v-1.9c0-.9.6-1.1 1-1.1h3V.5h-4.33C10.24.5 9.5 3.44 9.5 5.32v2.15h-3v4h3v12h5v-12h3.85l.42-4z"></path></svg>
+						</div></div>
+					</a>
+
+					<!-- Sharingbutton Twitter -->
+					<a class="resp-sharing-button__link social-bread-btn" href="https://twitter.com/intent/tweet/?text=AI+%26+Python+%7C+LINK+Academy&amp;url=http://www.link-academy.com/python-development-program" target="_blank" aria-label="Share on Twitter">
+					  <div style="padding: 0.6em;" class="resp-sharing-button resp-sharing-button--twitter resp-sharing-button--large"><div aria-hidden="true" class="resp-sharing-button__icon resp-sharing-button__icon--solid">
+						<svg version="1.1" id="svg5" xmlns:svg="http://www.w3.org/2000/svg"
+						xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 615.8 581.6"
+						style="enable-background:new 0 0 615.8 581.6;" xml:space="preserve">
+						<g id="layer1" transform="translate(52.390088,-25.058597)">
+						<path id="path1009" class="st0" d="M-41,38l230.1,307.6L-42.4,595.8H9.7l202.7-219l163.8,219h177.3l-243-324.9L526,38h-52.1
+						L287.2,239.7L136.3,38H-41z M35.7,76.4h81.5l359.7,481h-81.5L35.7,76.4z"/>
+						</g>
+						</svg>
+						</div></div>
+					</a>
+
+
+				</div>			</div> 
+                                                
+			<h1>
+    AI & Python Program – asimilează abilitățile programării AI pentru cele mai bine plătite joburi din viitor</h1>
+<div style="float: right;" class="tabelaIzborSmera">
+<table class="tabelaSmer" border="0">
+<tbody>
+<tr>
+<td><img src="https://www.link-academy.com/cms/mestoZaUploadFajlove/ai-python.jpeg" alt="AI &amp; Python Development - LINK Academy" width="434" /></td>
+</tr>
+<tr><th>Tip de studiu:</th></tr>
+<tr>
+<td>Online</td>
+</tr>
+<tr><th>Durată</th></tr>
+<tr>
+<td>9 luni</td>
+</tr>
+<tr><th>Ore de studiu:</th></tr>
+<tr>
+<td>260</td>
+</tr>
+<tr><th>Diplome și Certificări:</th></tr>
+<tr>
+<td>Python Institute Certified Entry-Level Python Programmer</td>
+</tr>
+<tr>
+<td>Python Institute Certified Associate in Python Programming</td>
+</tr>
+<tr>
+<td>Certiport IT Specialist Python</td>
+</tr>
+<tr>
+<td>CIW Data Analyst</td>
+</tr>
+<tr>
+<td>IABAC - Certified Data Analyst</td>
+</tr>
+<tr>
+<td>Cambridge International A&amp;AS Level Computer Science</td>
+</tr>
+<tr>
+<td>ICM Diploma (single subject) in Computer Science</td>
+</tr>
+<tr>
+<td>LINK Academy Certified AI &amp; Python Developer</td>
+</tr>
+<tr>
+<td>LINK English</td>
+</tr>
+<tr>
+<td>LINK German</td>
+</tr>
+<tr><th style="background-color: #0577be !important;"><a style="padding: 4px; font-size: 1.4em; background-color: #0577be ! important;" href="/inscriere" class="dugme">&Icirc;nscrieţi-vă </a></th></tr>
+</tbody>
+</table>
+</div>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+<p>AI (inteligența artificială) reprezintă cel mai actual și mai important trend IT, iar cel mai simplu mod de a păși &icirc;n această sferă inovativă este &icirc;nvățarea programării Python.</p>
+<p>Python este instrumentul principal pentru dezvoltarea proiectelor AI și Machine Learning și cea mai importantă tehnologie folosită de programatorii AI &icirc;n munca lor. Cele mai mari avantaje ale acestui limbaj de programare sunt ecosistemul dezvoltat al bibliotecilor open source care ușurează munca programatorilor, sintaxa sa lizibilă și simplă care amintește de limba engleză vorbită, flexibilitatea mare, posibilitatea de utilizare pe toate platformele și comunitatea de programatori dezvoltată.</p>
+<p>Python este un limbaj de programare open source foarte puternic și flexibil, care poate fi utilizat și pentru modelele Large Language, Data Science, Web și API development, automatizarea sistemelor, robotică, crearea de jocuri și multe altele.</p>
+<p>Python este, de asemenea, cunoscut sub numele de &bdquo;limbaj de programare hacking&rdquo;, deoarece este utilizat de către cei implicați &icirc;n securitatea Cyber sau testarea sistemelor și rețelelor.</p>
+<p>De fapt, puteți utiliza programarea &icirc;n Python &icirc;n nenumărate moduri &icirc;n viața de zi cu zi. Oricine poate utiliza gratuit limbajul de programare Python, fie &icirc;n scopuri comerciale, fie &icirc;n alte scopuri. Ușurința cu care este &icirc;nvățat și folosit și marea sa aplicare practică au făcut ca Python să &icirc;nregistreze o creștere continuă pe piață, at&acirc;t pe plan global, c&acirc;t și &icirc;n țara noastră.</p>
+<p><strong>Conform indexului celei mai mari asociații globale de experți IT &ndash; IEEE Computer Society, Python este &icirc;n prezent cel mai popular limbaj de programare.</strong></p>
+<p>Popularitatea sa este confirmată de cel mai &icirc;nalt rang &icirc;n sondajele Stack Overflow și Index TIOBE, numărul uriaș de proiecte GitHub care &icirc;l folosesc și faptul că de ani de zile a fost limbajul de programare pe care dezvoltatorii sunt cei mai dornici să-l stăp&acirc;nească &icirc;n viitor.</p>
+<h2>Tehnologiile AI deschid multe joburi pentru noua generație de programatori</h2>
+<p>Suntem martori că noile tehnologii apar de la o zi la alta, iar asta &icirc;nseamnă un singur lucru: progresul industriei IT și crearea de noi joburi și poziții &icirc;n aceasta. Conform Raportului despre viitorul activității Forumului economic global, joburile legate de dezvoltarea inteligenței artificiale (AI) și machine learning (ML) vor fi de departe cele mai căutate &icirc;n următorii cinci ani.</p>
+<p>Inteligența artificială poate va automatiza anumite joburi tradiționale, dar simultan va extinde alegerea joburilor disponibile, &icirc;n special a celor din sectorul IT. Toate pozițiile pentru care este nevoie de creativitate, inteligență emoțională și g&acirc;ndire problematică vor deveni și mai importante odată cu expansiunea tehnologiei AI. De aceea, toți care &icirc;ncep la timp cu asimilarea cunoștințelor pentru acest domeniu au un viitor luminos. Dezvoltarea tehnologiilor AI deja aduce o contribuție semnificativă expansiunii industriei IT, dar se așteaptă o creștere și mai mare și dezvoltarea acestui sector &icirc;n viitor.&nbsp;</p>
+<h2>Tehnologie rentabilă folosită de cele mai mari companii și organizații&nbsp;</h2>
+<p>Python&nbsp;C&acirc;t de bun este Python &icirc;n limbajul de programare o spune și faptul că este folosit de cele mai mari companii și organizații din lume &ndash; Wikipedia, Google, Facebook, Amazon, NASA, CERN, Spotify, Mozilla, Dropbox și Bursa din New York sunt doar c&acirc;teva dintre acestea.</p>
+<p>Suportul pentru instrumente și numeroasele biblioteci, prezența pe platformele majore (Windows, Mac, Linux, Raspberry Pi), comunitatea activă Python Development, literatura disponibilă și posibilitatea de utilizare &icirc;n cele mai diferite industrii &icirc;n combinație cu modelele AI au făcut acest limbaj drept cea mai rentabilă tehnologie din prezent.</p>
+<p>Cererea pentru experți de calitate este tot mai mare, așadar, <strong>salariul unui dezvoltator Python este printre cele mai mari din regiune &ndash; de la 900&euro; pentru juniori, p&acirc;nă la peste 2.600&euro; pe lună pentru seniori</strong> (&icirc;n străinătate salariile sunt și mai mari).&nbsp;</p>
+<h2>Ușor de &icirc;nvățat și foarte distractiv de utilizat&nbsp;</h2>
+<p>Python&nbsp;este ușor de &icirc;nvățat. Sintaxa sa este proiectată să fie lizibilă, simplă și destul de asemănătoare cu engleza obișnuită. Numărul de funcții din limbaj este mic, așadar, necesită puțin efort pentru a crea primele programe.</p>
+<p>De altfel, numele limbajului Python provine de la comedia britanică de televiziune Monty Python's Flying Circus, care a făcut ca Guido van Rossum, care a &icirc;nceput dezvoltarea acestei tehnologii, să vrea să-și sublinieze obiectivul principal &icirc;n crearea unui limbaj nou &ndash; să facă programarea la fel de distractivă ca serialul menționat.</p>
+<p>De aceea, la LINK Academy veți &icirc;nvăța programul AI &amp; Python Development &icirc;ntr-un mod interactiv și dinamic, cu scopul de a stăp&acirc;ni toate abilitățile de programare necesare &icirc;n acest limbaj și să deveniți candidatul dorit pentru joburile căutate din domeniul inteligenței artificiale (AI), machine learning, data science etc.</p>
+<p>Veți &icirc;nvăța: cele mai importante abilități de programare prin Python, structuri de date esențiale &icirc;n Python, programare orientată pe obiecte, Git și GitHub, gestionarea datelor folosind Python, lucrul cu bazele de date și SQL prin aplicare &icirc;n proiecte data science, analiza și editarea datelor folosind Python, abilități de vizualizare a datelor, folosirea R-ului &icirc;n proiectele data science, aplicarea tehnologiilor cloud &icirc;n lucrul cu datele, precum machine learning prin aplicare practică Python.&nbsp;</p>
+<p style="background-color: #e31b23; padding: 20px; border-radius: 10px; color: #fff; font-size: 1.5em; margin: 0; font-weight: 600;">Verificaţi dacă mai sunt locuri disponibile şi <a href="/inscrieri-la-cursurile-de-it-numar-limitat-de-locuri"><span style="text-decoration: underline; color: #fff;">&icirc;nscrieţi-vă la AI &amp; Python Development Program</span></a>.</p>
+<h2>AI &amp; Python&nbsp;Development &ndash;&nbsp;planul și programa</h2>
+<h4 class="AlignCtr">SEMESTER I</h4>
+<table class="tabela" border="0">
+<tbody>
+<tr>
+<td>No.</td>
+<td>Code</td>
+<td>Class</td>
+</tr>
+<tr>
+<td>1</td>
+<td>IPP</td>
+<td><a href="https://www.link-academy.com/cursul-python-and-programming-fundamentals">Introduction to Python Programming</a></td>
+</tr>
+<tr>
+<td>2</td>
+<td>OOP</td>
+<td>Object-Oriented Python and Core Data Structures</td>
+</tr>
+<tr>
+<td>3</td>
+<td>IGG</td>
+<td>Introduction to Git and GitHub</td>
+</tr>
+<tr>
+<td>4</td>
+<td>DMS</td>
+<td>Data Management and Storage with Python</td>
+</tr>
+<tr>
+<td>5</td>
+<td>DSDS</td>
+<td>Databases and SQL for Data Science with Python</td>
+</tr>
+<tr>
+<td>6</td>
+<td>EL1</td>
+<td><a href="https://www.link-academy.com/curs-english-language-1-limba-engleza-1">English Language 1</a>&nbsp;/&nbsp;<a href="https://www.link-academy.com/german-language-1-german-language-2">German Language 1</a>*</td>
+</tr>
+</tbody>
+</table>
+<h4 class="AlignCtr">SEMESTER II</h4>
+<table class="tabela" border="0">
+<tbody>
+<tr>
+<td>No.</td>
+<td>Code</td>
+<td>Class</td>
+</tr>
+<tr>
+<td>7</td>
+<td>DAP</td>
+<td>Data Analysis and Processing using Python</td>
+</tr>
+<tr>
+<td>8</td>
+<td>PDV</td>
+<td>Python Data Visualization</td>
+</tr>
+<tr>
+<td>9</td>
+<td>RDS</td>
+<td>R for Data Science and Data Analytics</td>
+</tr>
+<tr>
+<td>10</td>
+<td>DET</td>
+<td>Cloud Data Engineering Tools</td>
+</tr>
+<tr>
+<td>11</td>
+<td>MLP</td>
+<td>Introduction to Machine Learning using Python</td>
+</tr>
+<tr>
+<td>12</td>
+<td>BT</td>
+<td>Blockchain Technologies</td>
+</tr>
+<tr>
+<td>13</td>
+<td>CCS</td>
+<td><a href="https://www.link-academy.com/curs-cambridge-computer-science">Cambridge Computer Science</a>**</td>
+</tr>
+<tr>
+<td>14</td>
+<td>EL2</td>
+<td><a href="https://www.link-academy.com/curs-english-language-2-limba-engleza-2">English Language 2</a>&nbsp;/&nbsp;<a href="https://www.link-academy.com/german-language-1-german-language-2">German Language 2</a>*</td>
+</tr>
+</tbody>
+</table>
+<p><span style="font-size: 10pt;"><br />*Cursanții aleg care limbă vor să studieze și pe baza aceasta frecventează unul din cele două cursuri.</span><span style="font-size: 10pt;"><br />**&nbsp;Curs opțional.</span></p>
+<h2 id="dugme-fon" class="read_moreB dugme-fon" onclick="if(document.getElementById('tdiv').style.display==='block') document.getElementById('tdiv').style.display='none'; else document.getElementById('tdiv').style.display='block'">Acest program cuprinde 14 cursuri</h2>
+<div class="moreB dugme-fon-acc" id="tdiv" style="display: block;">
+<h3>1.&nbsp;Introduction to Python Programming</h3>
+<p>Acest curs &icirc;i introduce pe cursanți &icirc;n bazele programării prin Python. Scopul este de a dezvolta capacitatea de a crea și executa independent programe simple folosind sintaxa de bază, structuri de control și funcții. Cursul cuprinde, de asemenea, aplicarea soluțiilor &icirc;n proiecte reale.</p>
+<p>Sunt abordate teme precum variabile, tipuri de date, operatori, instrucțiuni condiționale, bucle (while și for), funcții și manipularea textului. Conceptele teoretice sunt explicate &icirc;ntr-un limbaj simplu, cu exemple practice din viața cotidiană a cursanților.</p>
+<h3>2.&nbsp;Object-Oriented Python and Core Data Structures</h3>
+<p>Cursul abordează structurile de date cheie &icirc;n Python, cum ar fi liste, tupluri, seturi, dicționare, cozi, stive, precum și funcții lambda. Cursanții vor &icirc;nvăța operațiuni de bază: sortare, tăiere, &icirc;mbinare, căutare și filtrare. De asemenea, cursul abordează gestionarea erorilor (try, except, finally) și organizarea codului prin module, pachete și spații de nume.</p>
+<p>A doua parte este dedicată elementelor de bază ale programării orientate pe obiecte: clase și obiecte, atribute și metode, constructori, moștenire, polimorfism și &icirc;ncapsulare. După curs, participanții vor fi capabili să modeleze concepte &icirc;n programele Python și să aleagă structuri de date adecvate pentru a rezolva probleme.</p>
+<h3>3.&nbsp;Introduction to Git and GitHub</h3>
+<p>Cursul prezintă cursanților versiunea codului folosind Git, un sistem popular de control al versiunilor. Veți &icirc;nvăța principiile de bază ale versiunii, folosind comenzile diff și patch, instalarea sistemului Git pe Windows, crearea unui cont de utilizator și a unui depozit și lucrul cu comenzile de bază Git: commit, branch, log, checkout,&nbsp;revert și status.</p>
+<p>De asemenea, cursul abordează utilizarea platformei GitHub pentru colaborare și gestionarea depozitelor de la distanță. Veți &icirc;nvăța cum să creați un cont GitHub, să vă conectați la un depozit de la distanță și să efectuați operațiuni pull și push. După curs, veți putea să utilizați eficient Git și GitHub &icirc;n lucrul &icirc;n echipă.</p>
+<h3>4.&nbsp;Data Management and Storage with Python</h3>
+<p>Acest curs acoperă elementele de bază ale gestionării datelor folosind Python. Veți &icirc;nvăța cum sunt reprezentate și procesate diferite tipuri de date &icirc;n programele Python, folosind structurile de date și modelul orientat pe obiecte.</p>
+<p>Partea principală a cursului este dedicată formatelor de reprezentare a datelor precum CSV, TSV, JSON, XML etc. Veți &icirc;nvăța cum să gestionați datele &icirc;n aceste formate cu ajutorul lui Python. Cursul abordează și elementele de bază ale lucrului cu baze de date, &icirc;n special baze de date relaționale și SQLite, care servește ca o introducere &icirc;n cursurile ulterioare.</p>
+<p>De asemenea, sunt abordate modalități de extragere a datelor de pe web, inclusiv web scraping și lucrul cu serviciile web RESTful. Cursul se &icirc;ncheie cu o introducere &icirc;n procesele ETL și fluxurile data pipeline, pe care le veți construi &icirc;n continuare.</p>
+<h3>5.&nbsp;Databases and SQL for Data Science with Python</h3>
+<p>Scopul cursului este ca participanții să asimileze bazele lucrului cu baze de date și SQL prin aplicarea acestora &icirc;n proiecte data science. Veți &icirc;nvăța cum să instalați serverul database și MySQL Workbench, să creați și să manipulați date folosind interogări SQL. Veți &icirc;nvăța operațiuni precum SELECT, INSERT, UPDATE și DELETE, precum și interogări mai complexe cu agregate și &icirc;mbinări de tabel.</p>
+<p>Veți &icirc;nțelege cum funcționează bazele de date, cum sunt organizate și cum să proiectați eficient structurile de date. La curs veți folosi Python &icirc;mpreună cu SQL pentru a lucra cu baze de date, inclusiv analiza datelor direct din baze de date cu ajutorul unor biblioteci precum pandas și sqlite3. După curs, veți putea integra abilitățile SQL și Python &icirc;n proiecte data science.</p>
+<h3>6. English Language 1 / German Language 1</h3>
+<p>La cursul English Language 1, respectiv German Language 1, veți face un test de evaluare a cunoștințelor de limbă engleză și germană, iar pe baza rezultatului obținut vi se va aloca nivelul corespunzător de pregătire pentru limba engleză (Starter, Elementary, Pre-Intermediate, Intermediate sau Upper-Intermediate), respectiv nivelul corespunzător pentru limba germană (German Language A1, German Language A2, German Language B1, German Language B2, German Language C1).</p>
+<p>Frecventarea acestor cursuri la un anumit nivel vă va ajuta să vă perfecționați cunoștințele, să asimilați un spectru nou de funcții ale limbii alese &icirc;n formă scrisă și orală și să vă &icirc;mbunătățiți &icirc;nțelegerea și utilizarea limbii.</p>
+<p><span style="font-size: 1.2em; font-weight: bold;">7.&nbsp;Data Analysis and Processing using Python</span></p>
+<p>Acest curs prezintă cursanților analiza și procesarea datelor folosind Python. Este destinat oricărei persoane care dorește să &icirc;nvețe cum să analizeze datele folosind acest limbaj de programare.</p>
+<p>Ca o continuare a cursului anterior, veți trece la procesarea și analiza datelor. Cursul abordează tehnici de curățare și preprocesare a datelor: eșantionare, gestionarea valorilor lipsă, normalizare, scalare, conversie, analizare și filtrare.</p>
+<p>Vă veți familiariza cu elementele de bază ale statisticii descriptive și inferențiale: valoare medie, mediană, varianță, deviație standard, distribuția datelor, corelație și testarea ipotezelor. Cursul folosește Jupyter Notebook pentru analiza interactivă și partajarea rezultatelor. După curs, veți putea să analizați &icirc;n mod independent datele și să luați decizii informate.</p>
+<h3>8.&nbsp;Python Data Visualization</h3>
+<p>Cursul este dedicat abilităților de vizualizare a datelor folosind Python. Vizualizarea face seturile de date complexe mai ușor de &icirc;nțeles, dezvăluind modele și tendințe.</p>
+<p>Vă veți familiariza cu tehnici folosind biblioteci precum Matplotlib, Seaborn, Bokeh, Panel și Plotly. Veți &icirc;nvăța diagrame precum histograme, diagrame de dispersie, diagrame cu bare și linii, hărți termice și altele.</p>
+<p>Veți &icirc;nvăța cum să alegeți tipul potrivit de diagramă pentru o anumită problemă. Cursul se &icirc;ncheie cu exemple de grafică interactivă pentru analiza datelor narative, permiț&acirc;nd prezentarea simplă a rezultatelor complexe. După curs, veți putea să vizualizați &icirc;n mod eficient datele și să transmiteți informații cheie.</p>
+<h3>9.&nbsp;R for Data Science and Data Analytics</h3>
+<p>Acest curs prezintă cursanților data science și analiza folosind R. Veți &icirc;nvăța cum să instalați R și să lucrați cu concepte de bază: variabile, funcții și structuri de date. Prin pachetele dplyr și tidyr, vei &icirc;nvăța pregătirea datelor pentru analiză sau modelare.</p>
+<p>Cursul abordează utilizarea lui ggplot2 pentru a crea grafice atractive și informative din punct de vedere vizual. Veți &icirc;nvăța cum să utilizați R pentru statistică descriptivă, testarea ipotezelor, analizele de regresie și alte tehnici cheie.</p>
+<p>Prin exemple practice, veți dob&acirc;ndi abilitățile de a analiza seturi mari de date, de a trage concluzii și de a crea modele predictive folosind &icirc;nvățarea automată. După curs, veți fi pregătiți să utilizați R eficient &icirc;n proiecte de data science.</p>
+<h3>10.&nbsp;Cloud Data Engineering Tools</h3>
+<p>Acest curs oferă o perspectivă asupra importanței și aplicării tehnologiilor cloud &icirc;n lucrul cu date. Vă veți familiariza cu concepte și implementări de bază cloud, precum Amazon Web Services, Google Cloud Platform și Microsoft Azure.</p>
+<p>Cursul se focusează pe serviciile de stocare &icirc;n cloud, inclusiv pe stocarea adaptată analizei. Veți &icirc;nvăța cum să utilizați instrumente pentru a crea fluxuri de date ETL (Extract, Transform, Load) și a le automatiza.</p>
+<p>Prin exemple practice, veți aplica cunoștințele anterioare &icirc;ntr-un mediu nou, care vă va ajuta să navigați mai bine &icirc;n lumea lucrului cu datele. După curs, veți fi instruiți să utilizați tehnologiile cloud &icirc;n proiecte de data engineering.</p>
+<h3>11.&nbsp;Introduction to Machine Learning using Python</h3>
+<p>Acest curs prezintă cursanților &icirc;nvățarea automată prin aplicarea practică a Python-ului. Veți aplica cunoștințele de colectare, procesare și vizualizare a datelor la crearea modelelor de &icirc;nvățare automată. Include toți pașii proiectului: analiza, transformarea datelor, selecția algoritmului, instruirea, validarea, testarea și publicarea modelului.</p>
+<p>Cursul acoperă algoritmi populari de clasificare și regresie. Veți &icirc;nvăța cum să optimizați hiperparametrii pentru a &icirc;mbunătăți performanța modelului.</p>
+<p>&Icirc;n cele din urmă, veți &icirc;nvăța cum să &icirc;mpachetați și să salvați modele pentru a fi utilizate &icirc;n alte sisteme. După curs, veți fi gata să creați și să implementați &icirc;n mod independent modele de &icirc;nvățare automată, &icirc;mbunătățindu-vă abilitățile &icirc;n inteligența artificială.</p>
+<h3>12. Blockchain Technologies</h3>
+<p>&Icirc;n acest curs, cursanții dob&acirc;ndesc cunoștințe de bază din domeniul tehnologiei blockchain, se familiarizează cu conceptul și cu tipurile de criptomonede, rolul și importanța acestui concept &icirc;n economia modernă, precum și perspectivele și tendințele sale de dezvoltare. Cursanții vor avea, de asemenea, oportunitatea de a afla despre securitatea blockchain, arhitectura blockchain, precum și oportunitatea de a aplica această tehnologie ca un proiect start-up.</p>
+<h3>13. Cambridge Computer Science</h3>
+<p>Cursul este proiectat și pregătit pentru a vă familiariza &icirc;n mod corespunzător cu diversele tehnologii ale informației susținute de Universitatea Cambridge. Este &icirc;mpărțit pe module și unități, acoperind subiecte care variază de la reprezentarea numerelor, multimedia, diferite tipuri de software, p&acirc;nă la hardware-ul computerului. Partea hardware este legată de arhitectura procesorului și de funcționarea procesorului &icirc;n sine. Securitatea și protecția datelor sunt prezentate &icirc;n continuare, &icirc;n timp ce &icirc;n ultima parte sunt abordate structuri de date și algoritmi.</p>
+<h3>14. English Language 2 / German Language 2</h3>
+<p>Pe baza programului frecventat la cursul English Language 1 sau German Language 1, la cursul English Language 2, respectiv German Language 2, puteți frecventa și unele dintre următoarele cursuri. Pentru limba engleză: Elementary, Pre-Intermediate, Intermediate sau Upper-Intermediate, iar pentru limba germană: German Language A2, German Language B1, German Language B2,&nbsp;German Language C1 sau IT German.</p>
+<h3>Cum arată cursurile?</h3>
+</div>
+<p>Cursurile pentru acest program se desfășoară exclusiv online, prin intermediul platformei noastre de e-Learning, care oferă flexibilitate și acces permanent la toate resursele educaționale.</p>
+<p>Acest program nu necesită nicio pregătire tehnică - cursurile sunt concepute astfel &icirc;nc&acirc;t să poată fi urmate de toți cursanții, indiferent de experiența anterioară. &Icirc;n timpul cursurilor, accentul se va pune pe abilitățile practice, necesare pentru a lucra cu tehnologiile și instrumentele de programare Python, cu minimul necesar de teorie. Veți obține cunoștințe utile cu ușurință, deoarece lecțiile sunt concepute pentru a vă ghida pas cu pas, cu concepte avansate de programare.</p>
+<div class="oIti">
+<p><iframe width="100%" height="394" src="https://www.youtube.com/embed/LixK8NZNtMQ?si=50M4SobC0vbu7Gqr" frameborder="0" allowfullscreen="allowfullscreen"></iframe><br /><br /></p>
+<div class="oIti">
+<h2>Asigurați-vă certificate recunoscute pe plan internațional:</h2>
+<h3>CERTIFICAT PYTHON INSTITUTE</h3>
+<p>La acest departament veți dob&acirc;ndi abilitățile necesare pentru a obține certificatele Python Institute extrem de apreciate, care permit programatorilor Python la nivel global să obțină cele mai bine plătite și mai interesante joburi &icirc;n acest domeniu:</p>
+<ul>
+<li>PCEP &ndash; Python Institute Certified Entry-Level Python Programmer</li>
+<li>PCAP &ndash; Python Institute Certified Associate in Python Programming</li>
+</ul>
+<h3>CERTIFICAT IT SPECIALIST PYTHON</h3>
+<p>AI &amp; Python Development Program vă va pregăti să obțineți certificatul IT Specialist Python emis de Certiport și Pearson VUE. Acest certificat confirmă &icirc;n ochii angajatorilor un spectru foarte larg de cunoștințe - de la recunoașterea și scrierea codului Python p&acirc;nă la &icirc;nlăturarea bug-urilor:</p>
+<ul>
+<li>Certiport IT Specialist Python</li>
+</ul>
+<h3><span>CIW DATA ANALYST CERTIFICATE</span></h3>
+<p><span>La finalizarea acestui program, participanții au oportunitatea de a susține examenul de certificare CIW Data Analyst. Acest certificat validează abilitățile de analiză și interpretare a datelor, de utilizare a instrumentelor analitice și de luare a deciziilor de afaceri bazate pe date.</span></p>
+<ul>
+<li>CIW Data Analyst</li>
+</ul>
+<h3><span>IABAC &ndash; CERTIFIED DATA ANALYST CERTIFICATE</span></h3>
+<p><span>Participanții la acest departament vor dob&acirc;ndi abilitățile necesare pentru a obține certificatul IABAC &ndash; Certified Data Analyst. Certificarea IABAC confirmă expertiza &icirc;n analiza datelor, modelarea statistică și utilizarea instrumentelor științei datelor pentru a lua decizii de afaceri informate.</span></p>
+<ul>
+<li>IABAC - Certified Data Analyst</li>
+</ul>
+<h3>CERTIFICAT CAMBRIDGE</h3>
+<p>Cursanții programului AI &amp; Python Development au posibilitatea de a susține examenul pentru obținerea&nbsp;<a href="https://www.link-academy.com/certificarile-internationale-cambridge-obtinute-la-link-academy">certificatului internațional Cambridge International</a> de expertiză, care este o garanție recunoscută la nivel internațional a cunoștințelor IT relevante:</p>
+<ul>
+<li>Cambridge International A&amp;AS Level Computer Science</li>
+</ul>
+<h3>CERTIFICAT ICM</h3>
+<p>Cursanții programului AI &amp; Python Development au oportunitatea de a susține examenul pentru a dob&acirc;ndi certificatul <a href="https://www.icm.education/" target="_blank">Institute of Commercial Management (ICM)</a>, al organizației internaționale de renume pentru certificare de expert și profesională și de a dob&acirc;ndi &icirc;ncă o dovadă a expertizei:</p>
+<ul>
+<li>ICM Diploma (single subject) in Computer Science</li>
+</ul>
+<p>De asemenea, după finalizarea programului AI &amp; Python Development la LINK Academy, mai puteți primi unul dintre cele <a href="https://www.link-academy.com/certificatul-link-academy">două certificate</a>:</p>
+<ul>
+<li>Certificatul LNK Academy care atestă frecventarea programululi AI &amp; Python Development;</li>
+<li>Certificatul LINK Academy Certified AI &amp; Python Developer.</li>
+</ul>
+</div>
+</div>
+			          <div class="btmLine" style="clear:both">            		<h2></h2>
+            		<div><div style="background-color: #e31b23; padding: 20px; border-radius: 10px; color: #fff; box-shadow: 0 1px 1px #9f9f9f;">
+<p style="margin: 0 auto 10px; font-size: 1.9em; line-height: 1.2em; font-weight: bold;">Verificați dacă mai sunt locuri disponibile! Sesiunea de &icirc;nscrieri 2026/27 este în curs.</p>
+<div style="margin-bottom: 15px;">
+<p style="margin: 0 auto 45px;">Pentru a afla mai multe despre &icirc;nscriere, daţi&nbsp;<a href="/inscrieri-la-cursurile-de-it-numar-limitat-de-locuri" class="ctaNewLink">clic aici</a>.</p>
+<a href="/inscriere" class="ctaNewButton"><span>&Icirc;</span>nscrie-te</a></div>
+</div></div>
+            		</div> 
+			</div> <!--end content-->	
+		</div> <!--end mainContent-->
+			
+                        <script>
+                            document.addEventListener("DOMContentLoaded", function(event) {
+                            	$('#mainSidebar a').click(function(e) {
+					$('#mainSidebar a').removeClass('active');
+					$(e.currentTarget).addClass('active');
+                                    });
+                            });
+                        </script>
+					<aside id="mainSidebar" class="cf">
+		<nav id="sidebarNav">
+	<div class="accordion">
+		
+    <p class="sidebar_naslov_p">PROGRAME</p>
+        
+    
+            <div class="accord-header activeRight">
+            <a  href="/programming-department" class="aktivnaStranica">Programming Department</a></div>
+            <div class="accord-content">
+                            <a  href="/devops-cloud-program"  >
+                		DevOps & Cloud                    </a>
+                
+                                <a  href="/ai-machine-learning-program"  >
+                		AI & Machine Learning                    </a>
+                
+                                <a  href="/python-development-program"  class="aktivnaStranica">
+                		AI & Python Program                    </a>
+                
+                                <a  href="/software-testing-and-qa-program-educational"  >
+                		Software Testing and QA Program                    </a>
+                
+                                <a  href="/frontend-javascript-development"  >
+                		Frontend JavaScript with AI                     </a>
+                
+                                <a  href="/microsoft-development-program"  >
+                		Microsoft Development Program                    </a>
+                
+                                <a  href="/java-development"  >
+                		Java Development                    </a>
+                
+                                <a  href="/programare-php"  >
+                		Programare PHP                    </a>
+                
+             </div> 
+ 
+            <div class="accord-header activeRight">
+            <a  href="/design-and-multimedia-department" >Design & Multimedia Department</a></div>
+            <div class="accord-content">
+                            <a  href="/ux-ui-pentru-program-intensiv"  >
+                		UX/UI Design                    </a>
+                
+                                <a  href="/print-and-graphic-design"  >
+                		Print & Graphic Design with AI                    </a>
+                
+                                <a  href="/web-design-2"  >
+                		Web Design with AI                    </a>
+                
+                                <a  href="/video-and-sound-production"  >
+                		Motion Design                    </a>
+                
+             </div> 
+ 
+            <div class="accord-header activeRight">
+            <a  href="/administration-department" >Administration Department</a></div>
+            <div class="accord-content">
+                            <a  href="/cybersecurity-program"  >
+                		Cybersecurity                    </a>
+                
+                                <a  href="/network-administration"  >
+                		Network Administration                    </a>
+                
+             </div> 
+ 
+            <div class="accord-header activeRight">
+            <a  href="/it-business-department" >IT Business Department</a></div>
+            <div class="accord-content">
+                            <a  href="/it-management"  >
+                		IT Management                    </a>
+                
+                                <a  href="/content-seo-manager"  >
+                		Content & SEO Manager                    </a>
+                
+                                <a  href="/social-media-manager-digital-marketing-planer-program"  >
+                		Social Media Manager                    </a>
+                
+                                <a  href="/ppc-digital-channels-manager"  >
+                		Digital Marketing                    </a>
+                
+                                <a  href="/web-project-manager-data-analyst"  >
+                		Web Project Manager & Data Analyst                    </a>
+                
+             </div> 
+ 
+            <div class="accord-header activeRight">
+            <a  href="/3d-design-cad-department" >3D Design & CAD</a></div>
+            <div class="accord-content">
+                            <a  href="/computer-aided-design"  >
+                		Computer Aided Design                    </a>
+                
+                                <a  href="/curs-de-design-interior"  >
+                		Interior Design                     </a>
+                
+                                <a  href="/architectural-design"  >
+                		Architectural Design                    </a>
+                
+                                <a  href="/product-design"  >
+                		Product Design                    </a>
+                
+             </div> 
+ 
+            <div class="accord-header activeRight">
+            <a  href="/mobile-department" >Mobile Department</a></div>
+            <div class="accord-content">
+                            <a  href="/microsoft-mobile-apps-development-program"  >
+                		Microsoft Development (pentru Android și iOS)                    </a>
+                
+             </div> 
+ 	</div>
+</nav> <!-- end sidebarNav -->
+	
+		
+<div>
+<div class="blokk pitanja" style="display: none;">
+<p>&Icirc;ntrebări?</p>
+<p>+40 (314) 326 162</p>
+</div>
+<div class="blokk pitanja">
+<p style="width: 100%; margin-bottom: 0; color: #e31b23; float: left; font-size: 17px;">&Icirc;nscrieri:</p>
+<p style="margin-top: 0; float: left !important; width: 100%; padding: 0 9px; margin-bottom: 0;">+40 (312) 289 318</p>
+<p style="margin-top: 0; float: left !important; width: 92%; padding: 0 9px; font-weight: 500; font-size: 0.8em;">Te ajutăm cu informații despre cursuri, &icirc;nscrieri și oferte disponibile.</p>
+<p style="width: 100%; margin: 0; color: #e31b23; float: left; font-size: 17px;">Financiar:</p>
+<p style="margin-top: 0; float: left !important; width: 100%; padding: 0 9px; margin-bottom: 0;">+40 (312) 289 320</p>
+<p style="margin-top: 0; float: left !important; width: 92%; padding: 0 9px; font-weight: 500; font-size: 0.8em;">Pentru &icirc;ntrebări legate de facturi, plăți sau documente financiare.</p>
+<p style="width: 100%; margin: 0; color: #e31b23; float: left; font-size: 17px;">Suport pentru cursanți:</p>
+<p style="margin-top: 0; float: left !important; width: 100%; padding: 0 9px; margin-bottom: 0;">+40 (312) 289 319</p>
+<p style="margin-top: 0; float: left !important; width: 92%; padding: 0 9px; font-weight: 500; font-size: 0.8em;">Dacă ești deja cursant și ai nevoie de ajutor cu platforma, programul sau cursurile tale, suntem aici.</p>
+</div>
+<div class="blokk cambridge-blokk"><a href="/certificarile-internationale-cambridge-obtinute-la-link-academy"> <img src="https://www.it-akademija.com/cms/mestoZaUploadFajlove/cambridge-blokk_.png" alt="slika" /></a>
+<p>Prin Autorizația Departamentului de Examinare Internațională Cambridge</p>
+</div>
+</div>
+		<div>
+<div class="blokk test-7-min">
+<h3><a href="https://enrollment.link-academy.com/quiz-test">TEST de 7 minute</a></h3>
+<p><a href="https://enrollment.link-academy.com/quiz-test">Verificați dacă LINK Academy este soluția corectă pentru cariera dvs. Rezervați-vă șapte minute și testați-vă.</a></p>
+</div>
+</div>
+
+         		<p></p>
+<!--
+<div class="blokk"><a href="https://www.link-academy.com/certificate/"><img src="/cms/mestoZaUploadFajlove/LAcert_.png" alt="Certificat" /></a></div>
+-->	<div class="blokk">
+                    <header><p style="margin: 0; text-align: center;padding:10px 0;; color: #fff!important; background: #000; border-bottom: 1px solid #E8E8E8; font-weight: bold; font-size: 1.5em;">Doriți un salariu bun?</p></header>
+		<p>
+			<p>Noi va putem ajuta. Va vom trimite instructiuni, invitatii la seminare gratuite si noutati de la LINK Academy. Introduceti doar e-mailul si numele dvs.</p>
+<form method="post" action="https://www.link-academy.com/nl/form.php?form=2" id="frmSS2" onsubmit="return CheckFormPolitika('sidebar',event,this);"><span style="float: left; margin: 8px 0px 0px;">E-mailul dvs:</span> <input name="email" type="email" />
+<p style="margin: 0px; height: 0px; clear: both;">&nbsp;</p>
+<span style="float: left; margin: 8px 0px 0px;">Numele dvs:</span> <input name="CustomFields[1]" id="CustomFields_1_2" type="text" /> <input name="CustomFields[12]" id="CustomFields_12_2" value="" type="hidden" /> <input type="hidden" id="CustomFields[23_2]_sidebar" name="CustomFields[23][]" value="sidebar" /> <br />
+<div style="clear: both; padding-top: 7px;"><input style="margin: 0;" id="CustomFields[26_2]_Prihvatam" name="CustomFields[26][]" class="politika-is" value="Prihvatam" type="checkbox" /> <label for="CustomFields[26_2]_Prihvatam">Da, vreau să mă &icirc;nscriu la newsletterul LINK Academy și sunt de acord cu <a href="https://www.link-academy.com/politica-de-confidentialitate-a-utilizatorului" target="_blank" style="color: #000;">politica LINK group de prelucrare a datelor.</a></label></div>
+<input type="hidden" id="actionRecaptcha" name="actionRecaptcha" value="sidebar" /> <input type="hidden" name="recaptcha_response" class="recaptchaResponse" /> <input name="format" value="h" type="hidden" /> <br /> <input class="dugme1" value="TRIMITE" type="submit" /></form>						
+		</p>
+	</div>
+<script>
+window.addEventListener('DOMContentLoaded', function() {
+    $("#CustomFields_12_2").val("RO");
+}, true);
+window.addEventListener('DOMContentLoaded', function() {
+    $(".politika-is").on("click", function(){
+        if($(this).is(':checked')){
+            $(this).removeClass("cb-form");
+        }
+    });
+}, true);
+/*function CheckFormPolitika(f) {
+    var email_re = /[a-z0-9!#$%&'*+\/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+\/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?/i;
+    if (!email_re.test(f.email.value)) {
+        $(f.email).css("border", "1px solid #e31b23");
+        var confirmEmail = false;
+    }else{
+        $(f.email).css("border", "1px solid gray");
+        var confirmEmail = true;
+    }
+    if($(f).find(".politika-is").is(':checked')){
+        $(f).find(".politika-is").removeClass("cb-form");
+        var confirmPolice = true;
+    }else{
+        $(f).find(".politika-is").addClass("cb-form");
+        var confirmPolice = false;
+    }
+    if(confirmEmail === false || confirmPolice === false){
+        return false;
+    }
+        return true;
+}*/
+function CheckFormPolitika(action,e,f) {
+    e.preventDefault();
+    var email_re = /[a-z0-9!#$%&'*+\/=?^_`{|}~-]+(?:\.[a-z0-9!#$%&'*+\/=?^_`{|}~-]+)*@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?/i;
+    if (!email_re.test(f.email.value)) {
+        $(f.email).css("border", "1px solid #e31b23");
+        var confirmEmail = false;
+    }else{
+        $(f.email).css("border", "1px solid gray");
+        var confirmEmail = true;
+    }
+    if($(f).find(".politika-is").is(':checked')){
+        $(f).find(".politika-is").removeClass("cb-form");
+        var confirmPolice = true;
+    }else{
+        $(f).find(".politika-is").addClass("cb-form");
+        var confirmPolice = false;
+    }
+    if(confirmEmail === false || confirmPolice === false){
+        return false;
+    }
+	recapcthaClient(action,f)
+        return true;
+}
+
+</script> 	  
+			     			     	<div class="blokk">
+<div class="flexslider">
+<h2><a href="/pareri-ale-studentilor-link-academy" style="color: #e31b23; text-decoration: none;">Succesele studenţilor</a></h2>
+<div id="utisci-sidebar">
+<div itemscope="" itemtype="https://schema.org/Review"><span itemprop="author" style="display: none;">Facebook, Inc.</span>
+<div itemprop="itemReviewed" itemscope="" itemtype="https://schema.org/Organization"><span itemprop="name" style="display: none;">LINKAcademy</span> <span id="aggregateRating" itemprop="aggregateRating" itemscope="" itemtype="https://schema.org/AggregateRating"> <span id="ratingValue" itemprop="ratingValue"><a href="/pareri-ale-studentilor-link-academy" style="text-decoration: none; color: #e31b23;">4.5</a></span> <span id="ratingImage"><img src="/cms/mestoZaUploadFajlove/zvezde/zvezda4-1.svg" alt="experiențe cu LINK Academy" /></span><span class="reviewCount-txt">Pe baza <br />recenziilor Google.</span> </span></div>
+</div>
+</div>
+<ul class="slides">
+<li><a href="/pareri-ale-studentilor-link-academy" style="text-decoration: none;"><img class="imgFloatLeftUtisak" src="https://www.link-academy.com/cms/mestoZaUploadFajlove/Bogdan_Bias_.jpg" alt="Bogdan_Bias" title="Bogdan_Bias" border="0" align="left" /></a>
+<p><a href="/pareri-ale-studentilor-link-academy" style="text-decoration: none; color: #000;">"Chiar dacă aveam cunoștințe de programare și &icirc;nainte de a mă &icirc;nscrie aici, pot spune că după un an de zile la programul PHP Web Development am reușit să &icirc;mi extind aria de cunoștințe și să mă decid să mă &icirc;nscriu la al doilea program &ndash; Administration..." <br /> <br /> <strong> Bogdan Bias, S&acirc;nnicolau-Mare, (PHP Web Development, Administration)</strong></a></p>
+</li>
+<li><a href="/pareri-ale-studentilor-link-academy" style="text-decoration: none;"><img class="imgFloatLeftUtisak" src="https://www.link-academy.com/cms/mestoZaUploadFajlove/Galia_Petrea_.jpg" alt="Galia Petrea" title="Galia Petrea" border="0" align="left" /></a>
+<p><a href="/pareri-ale-studentilor-link-academy" style="text-decoration: none; color: #000;">"Dupa 15 ani de experienta in domeniul Financiar, din care 11 ani ca Director economic (...) acest program este un plus de competenta binevenit, bazat pe strategii avansate de management foarte utile in activitatea mea practica." <br /> <br /> <strong> Galia Petrea, Timisoara, (IT Management)</strong></a></p>
+</li>
+<li><a href="/pareri-ale-studentilor-link-academy" style="text-decoration: none;"><img class="imgFloatLeftUtisak" src="https://www.link-academy.com/cms/mestoZaUploadFajlove/nichitean_laurentiu_2_.jpg" alt="Laurenţiu Nichitean" title="Laurenţiu Nichitean" border="0" align="left" /></a>
+<p><a href="/pareri-ale-studentilor-link-academy" style="text-decoration: none; color: #000;">&ldquo;Pentru mine, LINK Academy a fost ocazia pe care o aşteptam de ceva vreme, pentru a-mi pune &icirc;n valoare cunoştinţele &icirc;n domeniul web design şi pentru a obţine recunoaşterea internaţională prin intermediul certificărilor Adobe. Vreau să mulțumesc LINK Academy pentru seriozitatea şi profesionalismul de care au dat dovadă.&rdquo; <br /> <br /> <strong> Laurenţiu Nichitean, Constanţa (Web Design)</strong></a></p>
+</li>
+</ul>
+</div>
+</div>					
+				<div class="sidebarFoot"></div>		 
+        
+    			</aside>      
+
+	<footer id="mainFooter">
+	
+		<div class="logoFooter">
+			
+			<div class="stLogoImg">
+<a href="https://www.link-academy.com/"><img src="/images/logo-footer.png" alt="Şcoala cu care se găseşte mai uşor un job. Certificate recunoscute pentru îmbunătăţirea carierei. | LINK Academy" /></a></div>
+			
+<div class="ndLogoImg"><img src="/images/1071.png" alt="Cambridge şi alte certificate IT recunoscute pe plan internaţional | LINK Academy" /></div>
+			
+		</div> <!--end logoFooter-->
+		
+		<div class="footerNav cf">
+		
+			<div class="listFooter">
+		
+				<ul>
+				 <li><a href="https://www.link-academy.com/" >Link Academy</a></li>
+    <li><a href="/inscrieri-la-cursurile-de-it-numar-limitat-de-locuri" >ÎNSCRIERE</a></li>
+        <li><a href="/cursuri-de-specializare-in-domeniul-it-6-departamante" >PROGRAME</a></li>
+        <li><a href="/ce-obtineti-prin-scolarizarea-la-link-academy" >CE OBŢINEŢI</a></li>
+        <li><a href="/cum-sa-inveti-de-acasa-obtine-diploma-internationala" >E-LEARNING</a></li>
+        <li><a href="/obtineti-diploma-internationala-pentru-job-mai-bun" >DIPLOME ŞI CERTIFICATE</a></li>
+        <li><a href="/aflati-mai-multe-despre-link-academy" >DESPRE LINK ACADEMY</a></li>
+    <script language="JavaScript" src="js/flash-fix.js" type="text/javascript"></script>				</ul>
+				
+			</div> <!--end listFooter-->
+			<div class="linksFooter">
+			 <a rel="nofollow" href="https://anpc.ro/" target="_blank">ANPC</a>
+		<a rel="nofollow" href="https://www.link-academy.com/cms/mestoZaUploadFajlove/Regulament_de_scolarizare.pdf">Regulament de şcolarizare</a>			
+	<a rel="nofollow" href="https://www.link-academy.com/cms/mestoZaUploadFajlove/Regulament_de_scolarizare_(2010-2024).pdf">Regulamentul de școlarizare (2010-2024)</a>			
+	<a rel="nofollow" href="/protectia-prin-drepturile-de-autor">Toate drepturile rezervate</a>
+	<a rel="nofollow" href="/politica-de-confidentialitate-a-utilizatorului">Confidenţialitate</a>
+</div> <!--end linksFooter-->
+			
+<div class="phone">
+	<p>office@link-academy.com</p>
+		<p>+40 (312) 289 318</p>
+		<p class="social-fut-div" style='display:block'>
+					<a target="_blank" href="https://www.facebook.com/LINKAcademyRomania/" title="Facebook LINK Academy" class="social social-fut social-fb">fb</a>
+					<a target="_blank" href="https://www.instagram.com/link_academy/
+" title="Instagram LINK Academy" class="social social-fut social-ig">ig</a>
+					<a target="_blank" href="https://twitter.com/link_academy" title="Twitter LINK Academy" class="social social-fut social-tw">tw</a>
+					<a target="_blank" href="https://www.youtube.com/user/LinkAcademyRo" title="YouTube LINK Academy" class="social social-fut social-yt">yt</a>
+					
+				</p>
+</div>		</div> <!--end footerNav-->
+			
+		<div class="lastLine">
+			 <p class='leftP'>© 2026 SC <a target='blank' class='link' href='https://www.link-group.eu'>LINK group Education Services SRL</a>, CUI: RO27062641, Reg. Com. J35/958/2010.</p>
+<p class="rightP">Powered by <a target="_blank" class="link" rel="nofollow" href="http://www.link-softsolutions.com/">LINK CMS</a></p>
+<a target="_blank" class="rightP link"  href="https://www.link-academy.com/sitemap/">Sitemap</a>
+<!-- <p class="rightP"><a class="cokie-settings link" href="#">Preferinţe pentru cookie-uri</a></p> -->
+		</div>
+		
+	</footer>
+		
+	<div id="tel" class="hide-mobile2" style="display:none;">
+		<div id="contact-button" class="circle-icon pulsate">
+		<a href="tel:+40312289318"><img src="/cms/mestoZaUploadFajlove/zelena_slusalica.png" /></a>
+	</div>
+	<div id="contact-button-hint">
+		<a style="color:#fff;text-decoration:none" href="tel:+40312289318"><p>SUNA-NE</p></a>
+	</div>
+		</div>
+		<script>
+	setTimeout(function(){document.getElementById('tel').classList.remove('hide-mobile2');document.getElementById('tel').classList.add('hide-desktop');}, 15000);
+	</script>
+		
+	
+	
+	
+	
+	</div> <!--end wrapper-->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
+
+        <script type="text/javascript" src="https://www.link-academy.com/js/jquery.countdown.js"></script>
+        <script type="text/javascript" src="https://www.link-academy.com/js/flowplayer-3.1.4.min.js"></script>
+        <script type="text/javascript" src="https://www.link-academy.com/js/jquery-ui-1.7.3.custom.min.js"></script>
+        <script type="text/javascript" src="https://www.link-academy.com/js/jquery.flexslider.js"></script>
+        <script type="text/javascript" src="https://www.link-academy.com/js/customBox/custombox.js"></script>
+        <script type="text/javascript" src="https://www.link-academy.com/js/customBox/form.js"></script>
+        <script type="text/javascript" src="https://www.link-academy.com/js/slick.js"></script>
+		
+		<script src='/js/lead.js'></script>
+                <script type="text/javascript" src="https://www.link-academy.com/js/customBox/init.js"></script>
+			<link href="https://www.link-academy.com/css/ui-lightness/jquery-ui-1.7.3.custom.css" rel="stylesheet" type="text/css">
+
+        <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300italic,300,400italic,600,600italic,700,700italic&subset=latin,cyrillic-ext,latin-ext,cyrillic' rel='stylesheet' type='text/css'>
+        <link href='https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,300italic,700&subset=latin,cyrillic-ext,latin-ext,cyrillic' rel='stylesheet' type='text/css'>
+
+        <!-- light box -->
+        <script type="text/javascript" src="https://www.link-academy.com/js/jsLightBox/jquery.lightbox-0.5.js"></script>
+        <link rel="stylesheet" href="https://www.link-academy.com/js/jsLightBox/jquery.lightbox-0.5.css" type="text/css" media="screen" />
+		<link rel="stylesheet" href="https://www.link-academy.com/css/contact-button.css">
+        <link rel="stylesheet" href="https://www.link-academy.com/css/responsive-nav.css" type="text/css" media="screen" />
+        <script src="https://www.link-academy.com/js/responsive-nav.js"></script>
+        <link rel="stylesheet" href="https://www.link-academy.com/css/flexslider2.css">
+        <script src="https://www.link-academy.com/js/modernizr.custom.07543.js"></script>
+        <link rel="stylesheet" href="https://www.link-academy.com/js/customBox/custombox.css" type="text/css" media="screen" />
+		<link rel="stylesheet" href="https://www.link-academy.com/css/slick.css" type="text/css" media="screen" />
+<script type="text/javascript">
+	var nav = responsiveNav(".nav-collapse", {
+			customToggle: ".navCrte"
+		});
+</script>
+<script src='/js/utm_tracker.js'></script>
+<script>
+window.addEventListener('DOMContentLoaded', function() {
+    $(document).on("click", ".politika-checkbox ", function(e){
+        if($(this).is(':checked')){
+            $(this).removeClass("cb-form");
+        }
+        e.stopPropagation();
+    });
+}, true);
+
+
+// <![CDATA[
+document.addEventListener("DOMContentLoaded", function(event) { 
+$('.slider_slick').slick({
+	  centerMode: true,
+	  centerPadding: '60px',
+	  slidesToShow: 1,
+	  responsive: [
+		{	
+		  breakpoint: 768,
+		  settings: {
+			arrows: false,
+			centerMode: true,
+			centerPadding: '40px',
+			slidesToShow: 1
+		  }
+		},
+		{
+		  breakpoint: 480,
+		  settings: {
+			arrows: false,
+			centerMode: true,
+			centerPadding: '40px',
+			slidesToShow: 1
+		  }
+		}
+	  ]
+	});
+});
+// ]]>
+function setCookie(c_name,value,exdays)
+{
+
+var exdate=new Date();
+exdate.setDate(exdate.getDate() + exdays);
+var c_value=escape(value) + ((exdays==null) ? "" : "; expires="+exdate.toUTCString());
+//document.cookie = c_name+"="+c_value+"; path=/";
+document.cookie = c_name+"="+c_value+";";
+return true;
+}
+</script>
+
+
+
+
+			<link rel="stylesheet" href="https://www.link-academy.com//js/customBox/custombox.css" type="text/css" media="screen" />
+			<script>
+
+				function openCookieAdm() {
+					$.fn.custombox({
+						overlayClose: false,
+						customClass: "cookie-gdpr-adm",
+						url: "/gdpr.php",
+						escKey: false,
+						open: function() {
+							$('.kolacici-wrap').hide();
+						},
+						close: function() {
+							//  $('.kolacici-wrap').show();
+						}
+					});
+				}
+
+				window.addEventListener('DOMContentLoaded', function() {
+					$(document).ready(function() {
+
+				if(typeof $.fn.custombox != 'function'){
+					$.getScript("https://www.link-academy.com//js/customBox/custombox.js");
+					$.getScript("https://www.link-academy.com//js/customBox/init.js");
+				}
+						$(document).on("click", "a", function(e) {
+							if ($(this).attr("id") == "politikaOK") return true;
+							e.preventDefault();
+							// $("#politikaOK").trigger('click');
+							location.href = $(this).attr("href");
+						});
+						/*$(document).on("click", "#wrap-kolacic-wrap", function (e) {
+							e.stopImmediatePropagation();
+								if (!$(event.target).is("a") && !$(event.target).is("#wrap-kolacic-wrap")) {
+								 
+									return;
+								}
+								$('#wrap-kolacic-wrap').css("z-index","-9999");
+							$("#politikaOK").trigger('click');
+							
+						});*/
+						$('.cookie-adm').on('click', function() {
+							openCookieAdm();
+						})
+
+						$(document).on("click", "#politikaOK", function(e) {
+
+							var GDPR = '4e94c8ad46c8aef1ca637841dfbe2159';
+							agree = 3;
+							trajanje = 1825;
+							//setCookie(GDPR,agree,1825);
+							var exdate = new Date();
+							exdate.setDate(exdate.getDate() + trajanje);
+							var c_value = escape(agree) + ((trajanje == null) ? "" : "; expires=" + exdate.toUTCString());
+							document.cookie = GDPR + "=" + c_value + "; path=/";
+							if (typeof gtag === 'function') {
+								gtag('consent', 'update', {
+									'ad_storage': 'granted',
+									'analytics_storage': 'granted',
+									'ad_user_data': 'granted',
+									'ad_personalization': 'granted'
+								});
+							}
+							$(".kolacici-wrap").css("display", "none");
+							e.preventDefault();
+							location.reload();
+							return true;
+						});
+
+					});
+				}, true);
+			</script>
+
+			<div id="wrap-kolacic-wrap" style="transition: all 0.2s ease 0s;z-index: 10012;position: fixed;width: 100%;height: auto;top: 0;left: 0;">
+				<div class="kolacici-wrap">
+					<div class="kolacici">
+						<div class="large-6 columns">
+							<p class="desktop-dugme"><span><a href="#" id="politikaOK">De acord</a></span></p>
+							<h5>Notă despre cookie-uri</h5>
+							<p>
+								Pentru a vă oferi o experiență perfectă la accesarea link-academy.com, colectăm informații prin utilizarea de cookie-uri. Acest lucru ne va permite să îmbunătățim performanța paginii pentru dvs., să vă oferim exact conținutul și publicitatea care vă interesează, acestea asigurându-vă o navigare plăcută.</p>
+							<button class="collapsible active" style='text-decoration:none;'>Continuați</button>
+							<div class="content">
+								<p>Unele dintre aceste cookie-uri sunt necesare pentru a vă oferi serviciile noastre. Alte cookie-uri, inclusiv cele ale unor terțe părți, nu sunt indispensabile, dar fără ele, acest site web nu poate funcționa la calitatea perfectă, obișnuită; În plus, conținutul fără aceste cookie-uri nu poate fi personalizat în funcție de nevoile dvs.
+									Făcând clic pe „de acord” sau prin utilizarea ulterioară a site-ului, sunteți de acord cu setarea <a href="/politica-de-confidentialitate-a-utilizatorului">cookie-urilor</a>. Aici puteți găsi mai multe informații despre politica noastră privind cookie-urile. <a href="/politica-de-confidentialitate-a-utilizatorului" id="politikaLink">Mai multe informații</a></p>
+							</div>
+							<button style='float:right;margin-bottom:1em;font-size:1em;background: none;border: none;cursor: pointer;text-decoration: underline;color: #e31b23;' onclick='openCookieAdm()'>Administreaza preferintele</button>
+							<p class="mobile-dugme">
+								<a style='font-size:16px' href="/politica-de-confidentialitate-a-utilizatorului" id="mobile-more">Mai multe informații</a>
+								<span><a href="#" id="politikaOK">De acord</a></span>
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<script>
+				var coll = document.getElementsByClassName("collapsible");
+				var i;
+
+				for (i = 0; i < coll.length; i++) {
+					coll[i].addEventListener("click", function() {
+						this.classList.toggle("active");
+						var content = this.nextElementSibling;
+						if (content.style.display === "block") {
+							content.style.display = "none";
+						} else {
+							content.style.display = "block";
+						}
+					});
+				}
+			</script>
+
+			<!--kolacici-wrap-->
+        <div href="#popupAll" id="popupAll" class="popup-data" data-drzavaid="249" data-stranicaid="11396" style="display: none;">
+            <div id="contentPopupAll" class="popupContent"></div>
+        </div>
+        
+  
+
+    <script>
+// SKRIVANJE KOLONE SA VECIM BROJEM RATA
+'false' == 'true' ?  $('.showRate').show() : $('.showRate').hide() ;
+
+
+/* ************************************ */
+/*                                      */
+/*  NAME: STICKY MENU                   */
+/*                                      */
+/*  CODE: Ivan Veljkovic                */
+/*  DATE: 30.10.2022                    */
+/*  VERSION: 3.01                       */
+/*  ORGANIZATION: Link Group doo        */
+/*                                      */
+/* ************************************ */
+
+
+$(document).ready(function () {
+
+    var mainNav = 0;
+    var wrapperNav = 0;
+    var topNewsHeight = $('.topNews').length ? document.querySelector('.topNews').offsetHeight : 0;
+    var headerHeight = $('#header').length ? document.querySelector('#header').offsetHeight : 0;
+    var breadcrumb = 0;
+    var hmainNav = 0;
+    var hwrapperNav = 0;
+    var hbreadcrumb = 0;
+    var total;
+    var btotal;
+
+    var scrollvar = headerHeight + topNewsHeight + 20;
+
+    $(window).resize(function () {
+        topNewsHeight = $('.topNews').length ? document.querySelector('.topNews').offsetHeight : 0;
+        headerHeight = $('#header').length ? document.querySelector('#header').offsetHeight : 0;
+        scrollvar = headerHeight + topNewsHeight + 20;
+
+        if ($(window).width() <= 768) {
+            headerHeight += 16;
+
+            if ($(window).scrollTop() > scrollvar) {
+
+                if ($('#mainNav').length) {
+                    mainNav = document.querySelector('#mainNav');
+                    hmainNav = mainNav.offsetHeight;
+                }
+                if ($('#wrapperNav').length) {
+                    wrapperNav = document.querySelector('#wrapperNav');
+                    hwrapperNav = wrapperNav.offsetHeight;
+                }
+                if ($('#breadcrumb').length) {
+                    breadcrumb = document.querySelector('#breadcrumb');
+                    hbreadcrumb = breadcrumb.offsetHeight;
+                }
+                total = hmainNav + hwrapperNav + hbreadcrumb + 25;
+                btotal = hmainNav + hwrapperNav;
+                $('#wrapper.scrolled').attr('style', 'margin-top: ' + total + 'px !important');
+                $('#breadcrumb').attr('style', 'top: ' + btotal + 'px !important');
+
+            }
+        }
+        else {
+            $("#wrapper").removeAttr("style");
+        }
+    });
+
+    $(window).scroll(function (event) {
+        if ($(window).scrollTop() <= headerHeight) {
+            $("#links").removeClass("scrolled");
+            $("#wrapper").removeClass("scrolled");
+            $("#wrapper").removeAttr("style");
+        }
+        if ($(window).scrollTop() > headerHeight) {
+            $("#links").addClass("scrolled");
+            $("#wrapper").addClass("scrolled");
+            if ($(window).scrollTop() <= scrollvar) {
+                if (window.matchMedia('(max-width: 768px)').matches) {
+                    if ($('#mainNav').length) {
+                        mainNav = document.querySelector('#mainNav');
+                        hmainNav = mainNav.offsetHeight;
+                    }
+                    if ($('#wrapperNav').length) {
+                        wrapperNav = document.querySelector('#wrapperNav');
+                        hwrapperNav = wrapperNav.offsetHeight;
+                    }
+                    total = hmainNav + hwrapperNav + 20;
+                    $('#wrapper.scrolled').attr('style', 'margin-top: ' + total + 'px !important');
+                } else {
+                    if ($('#mainNav').length) {
+                        mainNav = document.querySelector('#mainNav');
+                        hmainNav = mainNav.offsetHeight;
+                    }
+                    if ($('#wrapperNav').length) {
+                        wrapperNav = document.querySelector('#wrapperNav');
+                        hwrapperNav = wrapperNav.offsetHeight;
+                    }
+                    total = hmainNav + hwrapperNav;
+                    $('#wrapper.scrolled').attr('style', 'margin-top: ' + total + 'px !important');
+                }
+            }
+        }
+        if ($(window).scrollTop() < scrollvar) {
+            $("#breadcrumb").removeClass("scrolled");
+            $("#breadcrumb").removeAttr("style");
+        }
+        if ($(window).scrollTop() > scrollvar) {
+            $("#breadcrumb").addClass("scrolled");
+            if (window.matchMedia('(max-width: 768px)').matches) {
+                if ($('#breadcrumb').length) {
+                    breadcrumb = document.querySelector('#breadcrumb');
+                    hbreadcrumb = breadcrumb.offsetHeight;
+                }
+                total = hmainNav + hwrapperNav + hbreadcrumb + 25;
+                btotal = hmainNav + hwrapperNav;
+                $('#wrapper.scrolled').attr('style', 'margin-top: ' + total + 'px !important');
+                $('#breadcrumb').attr('style', 'top: ' + btotal + 'px !important');
+            } else {
+                if ($('#mainNav').length) {
+                    mainNav = document.querySelector('#mainNav');
+                    hmainNav = mainNav.offsetHeight;
+                }
+                if ($('#wrapperNav').length) {
+                    wrapperNav = document.querySelector('#wrapperNav');
+                    hwrapperNav = wrapperNav.offsetHeight;
+                }
+                total = hmainNav + hwrapperNav;
+                $('#wrapper.scrolled').attr('style', 'margin-top: ' + total + 'px !important');
+            }
+        }
+    });
+
+});
+
+    </script>
+    <!-- /Sticky Menu -->
+
+
+</body>
+</html>
