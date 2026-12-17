@@ -1,0 +1,242 @@
+[
+    {
+        "id": "ba8f1a1d-8ad8-4777-a2dc-2b35044fc15c",
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-02",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Anul Nou"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "18886b52-0328-40a6-b442-e552c4546982",
+        "startDate": "2027-01-06",
+        "endDate": "2027-01-06",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Bobotează"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "7672d292-44e3-41ed-b3ac-534184b2341e",
+        "startDate": "2027-01-07",
+        "endDate": "2027-01-07",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Sfântul Ion"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "c0c48d63-330c-454d-8284-80664e4b6f08",
+        "startDate": "2027-01-24",
+        "endDate": "2027-01-24",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Ziua Unirii Principatelor Române"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "e800b84a-9bff-4859-92ea-b78c68e0056b",
+        "startDate": "2027-04-30",
+        "endDate": "2027-04-30",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Vinerea Mare"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "f80dac02-942d-49c3-b242-1631b1ce20c5",
+        "startDate": "2027-05-01",
+        "endDate": "2027-05-01",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Ziua Muncii"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "4379d891-8868-4db7-a48b-2d236d04d148",
+        "startDate": "2027-05-02",
+        "endDate": "2027-05-02",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Prima zi de Paşte"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "5e893651-3ded-47be-be40-987de5147ed3",
+        "startDate": "2027-05-03",
+        "endDate": "2027-05-03",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "A doua zi de Paște"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "9cd64ce4-1486-4f59-93d3-1e735aae22c9",
+        "startDate": "2027-06-01",
+        "endDate": "2027-06-01",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Ziua Copilului"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "8ba6b90f-0306-4a59-8abc-99e79a990fad",
+        "startDate": "2027-06-07",
+        "endDate": "2027-06-07",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Prima zi de Rusalii"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "259296cb-3c86-4174-b41b-1f4622a65897",
+        "startDate": "2027-06-20",
+        "endDate": "2027-06-20",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "A doua zi de Rusalii"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "f995e297-0d77-430e-9866-0ead7fca2969",
+        "startDate": "2027-08-21",
+        "endDate": "2027-08-21",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Adormirea Maicii Domnului"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "9f3b3948-c28f-425d-ab74-789d236dc676",
+        "startDate": "2027-11-30",
+        "endDate": "2027-11-30",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Sfântul Apostol Andrei"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "cb107743-f5de-4108-b720-eb61d8af5326",
+        "startDate": "2027-12-01",
+        "endDate": "2027-12-01",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Ziua Națională a României"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "86c752a6-efd8-4f15-a7ac-6a5a064e513c",
+        "startDate": "2027-12-25",
+        "endDate": "2027-12-25",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "Prima zi de Crăciun"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    },
+    {
+        "id": "27ddcb10-50fc-45bd-8f72-ac2296163159",
+        "startDate": "2027-12-26",
+        "endDate": "2027-12-26",
+        "type": "Public",
+        "name": [
+            {
+                "language": "RO",
+                "text": "A doua zi de Crăciun"
+            }
+        ],
+        "regionalScope": "National",
+        "temporalScope": "FullDay",
+        "nationwide": true
+    }
+]
