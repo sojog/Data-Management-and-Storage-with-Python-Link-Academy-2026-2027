@@ -1,0 +1,23 @@
+div{
+    color:red;
+}
+
+div {
+    color:blueviolet;
+}
+
+p.portocalie{
+    color:chartreuse;
+}
+
+.portocalie {
+    color:orangered;
+}
+
+#nr2 {
+    color:rgb(126, 148, 141);
+}
+
+.portocalie.galbena{
+    background-color: black;
+}
