@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        main, #romania, #germania {
+            display: flex;
+        }
+        main {
+            justify-content: space-between;
+        }
+        #romania, #germania {
+            height: 200px;
+            width: 300px;
+        }
+        #romania > div, #germania > div {
+            flex:1;
+        } 
+        #germania{
+            flex-direction: column;
+        }
+        .albastru{
+            background-color: 	#002B7F;
+        }
+        .galben {
+            background-color:#FCD116 ;
+        }
+        .rosu{
+            background-color:	#CE1126;
+        }
+        .negru{
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div id="romania">
+            <div class="albastru"></div>
+            <div class="galben"></div>
+            <div class="rosu"></div>
+        </div>
+        <div id="germania">
+            <div class="negru"></div>
+            <div class="rosu"></div>
+            <div class="galben"></div>
+        </div>
+
+    </main>
+</body>
+</html>
