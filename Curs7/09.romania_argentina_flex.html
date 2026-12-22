@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Romania vs Argentina - 1994</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f2f5;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            margin-bottom: 5px;
+        }
+
+        .date {
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .pitch {
+            width: 1000px;
+            height: 600px;
+            background-color: #287341;
+            position: relative;
+            border: 3px solid white;
+            border-radius: 8px;
+            display: flex;
+        }
+
+        .boundary {
+            position: absolute;
+            inset: 10px;
+            border: 2px solid white;
+        }
+
+        .halfway-line {
+            position: absolute;
+            left: 50%;
+            top: 10px;
+            bottom: 10px;
+            border-left: 2px solid white;
+        }
+
+        .center-circle {
+            position: absolute;
+            width: 160px;
+            height: 160px;
+            border: 2px solid white;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .center-spot {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background-color: white;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .penalty-area {
+            position: absolute;
+            width: 150px;
+            height: 320px;
+            border: 2px solid white;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .left {
+            left: 10px;
+        }
+
+        .right {
+            right: 10px;
+        }
+
+        .goal-area {
+            position: absolute;
+            width: 50px;
+            height: 150px;
+            border: 2px solid white;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        .pitch{
+          justify-content: space-between;
+        }
+        #romania, #argentina {
+          display: flex;
+          flex-direction: row;
+          justify-content: space-evenly;
+          flex:1;
+        }
+        #argentina {
+          flex-direction: row-reverse;
+        }
+        .linie{
+          display: flex;
+          flex-direction: column;
+          justify-content: space-evenly;
+          flex:1;
+
+        }
+
+        .player {
+            /* position: absolute;
+            transform: translate(-50%, -50%); */
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        .romania::before {
+            content: "";
+            display: block;
+            width: 12px;
+            height: 12px;
+            background-color: #FFDA44;
+            border-radius: 50%;
+            margin: 0 auto 5px;
+        }
+
+        .argentina::before {
+            content: "";
+            display: block;
+            width: 12px;
+            height: 12px;
+            background-color: #A5DEFF;
+            border-radius: 50%;
+            margin: 0 auto 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Romania 3 - 2 Argentina</h1>
+    <p class="date">1994 FIFA World Cup | 3 July 1994</p>
+
+    <div class="pitch">
+
+        <div class="boundary"></div>
+        <div class="halfway-line"></div>
+        <div class="center-circle"></div>
+        <div class="center-spot"></div>
+
+        <div class="penalty-area left"></div>
+        <div class="penalty-area right"></div>
+
+        <div class="goal-area left"></div>
+        <div class="goal-area right"></div>
+          
+
+        <div id="romania">
+
+          <div class="linie">
+                    <div class="player romania">Prunea</div>
+          </div>
+
+          <div class="linie">
+               <div class="player romania">Mihali</div>
+
+               <div class="player romania">Belodedici</div>
+
+               <div class="player romania">Prodan</div>
+          </div>
+
+
+          <div class="linie">
+               <div class="player romania">Selymes</div>
+
+               <div class="player romania">Lupescu</div>
+
+               <div class="player romania">Popescu</div>
+               <div class="player romania">Petrescu</div>
+               
+          </div>
+
+          <div class="linie">
+                    <div class="player romania">Hagi</div>
+          
+
+         
+               <div class="player romania">Munteanu</div>
+               
+          
+          </div>
+
+          <div class="linie">
+               <div class="player romania">Dumitrescu</div>
+          </div>
+               <!-- ROMANIA -->
+          
+
+          
+
+          
+
+     
+
+          
+     </div>
+
+        <!-- ARGENTINA -->
+
+     <div id="argentina">
+            <div class="linie">
+                  <div class="player argentina">Islas</div>
+            </div>
+          <div class="linie">
+               <div class="player argentina">Caceres</div>
+
+          <div class="player argentina">Sensini</div>
+
+          <div class="player argentina">Ruggeri</div>
+
+          <div class="player argentina">Chamot</div>
+          </div>
+          <div class="linie">
+               <div class="player argentina">Basualdo</div>
+
+               <div class="player argentina">Redondo</div>
+
+               <div class="player argentina">Simeone</div>
+
+               <div class="player argentina">Ortega</div>
+          </div>
+          <div class="linie">
+               <div class="player argentina">Balbo</div>
+
+        <div class="player argentina">Batistuta</div>
+          </div>
+
+     
+
+        
+
+        
+
+        
+
+     </div>
+
+    </div>
+
+</body>
+</html>
